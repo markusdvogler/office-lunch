@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-27T16:29:02+00:00",
-  "date": "2026-11-27",
-  "weekday": "friday",
+  "generated_at": "2026-11-30T18:55:11+00:00",
+  "date": "2026-11-30",
+  "weekday": "monday",
   "restaurants": [
     {
       "id": "hortus",
@@ -25,30 +25,36 @@
         "de": {
           "items": [
             {
-              "title": "Shakshuka",
-              "description": "Aubergine, Tomate, Kapija-Paprika, Schweizer Freilandeier, Petersilien-Feta-Crumble, Fladenbrot",
+              "title": "Grünes Thai-Curry (vegan)",
+              "description": "Weizennudeln, Zucchetti, Edamame, Erbsen, Kefen, Spinat, Broccoli, Paprika, Limette, Sesam, Cashew",
               "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             }
           ]
         },
         "en": {
           "items": [
             {
-              "title": "Shakshuka",
-              "description": "Eggplant, Tomato, Kapija Peppers, Swiss Free-Range Eggs, Parsley Feta Crumble, Flatbread",
+              "title": "Green Thai Curry (vegan)",
+              "description": "Wheat Noodles, Zucchini, Edamame, Peas, Snow Peas, Spinach, Broccoli, Bell Peppers, Lime, Sesame, Cashews",
               "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             }
           ]
         },
         "fr": {
           "items": [
             {
-              "title": "Chakchouka",
-              "description": "Aubergine, tomate, poivron Kapija, œufs suisses de poules élevées en plein air, crumble de feta et de persil, pain plat",
+              "title": "Curry thaï vert (vegan)",
+              "description": "Nouilles de blé, courgettes, edamame, petits pois, pois mange-tout, épinards, brocoli, poivrons, citron vert, sésame, noix de cajou",
               "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             }
           ],
           "translated_from": "de"
@@ -82,7 +88,7 @@
         "de": {
           "items": [
             {
-              "title": "Asia Gemüse-Pfanne mit Tofu, Sesam Reisnudeln & Mungosprossen",
+              "title": "Gnocchetti Sardi mit Erbsli-Pesto Linsen, Trockentomaten & Parmesan-Chip",
               "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
               "tags": []
@@ -92,7 +98,7 @@
         "en": {
           "items": [
             {
-              "title": "Asian stir-fried vegetables with tofu, sesame rice noodles & mung bean sprouts",
+              "title": "Gnocchetti Sardi with pea pesto, lentils, sun-dried tomatoes & Parmesan crisp",
               "description": "incl. salad or soup",
               "price": "CHF 22.00",
               "tags": []
@@ -103,7 +109,7 @@
         "fr": {
           "items": [
             {
-              "title": "Poêlée de légumes asiatiques avec tofu, nouilles de riz au sésame et germes de soja mungo",
+              "title": "Gnocchetti sardi au pesto de petits pois, lentilles, tomates séchées et chips de parmesan",
               "description": "avec salade ou soupe",
               "price": "CHF 22.00",
               "tags": []
@@ -123,22 +129,28 @@
         "de": {
           "items": [
             {
-              "title": "PLANTED GESCHNETZETES",
-              "description": "Glocal · Kichererbsen, Quinoa mit Grünerbsen, Menüsalat",
+              "title": "ALOO GOBI",
+              "description": "Glocal · Kichererbsen-Blumenkohl Curry, Kartoffeln, Zwiebel Pickles, Couscous, Menüsalat",
               "price": null,
               "tags": [
                 "vegan"
               ]
             },
             {
-              "title": "TACOS",
-              "description": "Traditional · Chili con carne, geriebener Cheddar, Langkornreis, Guacamole",
+              "title": "FLEISCHVOGEL",
+              "description": "Traditional · Rindsroulade, Jägersauce, Nudeln, Wurzelgemüse",
               "price": null,
               "tags": []
             },
             {
               "title": "SAISONALE SALATBAR: sagen Sie uns",
-              "description": "Salate · was Sie auf Ihrem Teller haben möchten!, Blattsalat, hausgemachte Salate & warme Toppings",
+              "description": "Salate · was Sie auf Ihrem Teller haben möchten!, Blattsalat, hausgemachte Salate und warme Toppings",
+              "price": null,
+              "tags": []
+            },
+            {
+              "title": "DÖNER TELLER",
+              "description": "Weekly Special · Poulet Kebabfleisch, Eisberg Salat, Tomate, Gurke, Zwiebeln, Pommes frites, provenzalischer und Joghurt Dip",
               "price": null,
               "tags": []
             }
@@ -147,22 +159,28 @@
         "fr": {
           "items": [
             {
-              "title": "Planted Mexikanisch mariniert",
-              "description": "Glocal · Quinoa gekocht, Menüsalat mit Knorr",
+              "title": "Aloo Gobi Kichererbsen Blumenkohl Kartoffeln Curry, Port. 290g",
+              "description": "Glocal · Couscous gekocht, Zwiebeln Pickles rot, Zwiebeln, Couscous, Menüsalat mit Knorr",
               "price": null,
               "tags": [
                 "vegan"
               ]
             },
             {
-              "title": "Weizentortilla mit Chili con Carne",
-              "description": "Traditional · Riz long grain étuvé, Guacamole, Sauce au fromage cheddar",
+              "title": "Rinds Fleischvogel geschmort, Port. 200g",
+              "description": "Traditional · Teigwaren Nudeln gekocht vegan, Wurzel Gemüse geröstet",
               "price": null,
               "tags": []
             },
             {
-              "title": "Mélange de feuilles de salade, Salad Bowl",
-              "description": "Salate · Salade de carottes, Salade de betterave rouge, Salade de concombres, Taboulé, port. à 200g, Sauce à salade au vinaigre balsamique",
+              "title": "Blattsalat Mischung Salat Bowl",
+              "description": "Salate · Salade de carottes, Salade de concombre à l’aneth, Salade de betterave rouge, Taboulé, port. à 200g, Sauce à salade au vinaigre balsamique",
+              "price": null,
+              "tags": []
+            },
+            {
+              "title": "Haut de cuisse de poulet rôti, port. à 160g",
+              "description": "Weekly Special · Gemüse Rohkost Salat, Sauce cocktail, Pommes frites, Sauce au yaourt kebab",
               "price": null,
               "tags": []
             }
@@ -171,22 +189,28 @@
         "en": {
           "items": [
             {
-              "title": "PLANTED STRIPS OF MEAT",
-              "description": "Glocal · Chickpeas, quinoa with green peas, mixed salad",
+              "title": "ALOO GOBI",
+              "description": "Glocal · Chickpea and Cauliflower Curry, Potatoes, Onion Pickles, Couscous, Side Salad",
               "price": null,
               "tags": [
                 "vegan"
               ]
             },
             {
-              "title": "PORK TACOS",
-              "description": "Traditional · Chili con carne, grated cheddar, long-grain rice, guacamole",
+              "title": "MEATBIRD",
+              "description": "Traditional · Beef roulade, hunter's sauce, pasta, root vegetables",
               "price": null,
               "tags": []
             },
             {
               "title": "SEASONAL SALAD BAR: Tell us",
-              "description": "Salads · What you want on your plate!, leaf salad, homemade salads & warm toppings",
+              "description": "Salads · What you want on your plate!, leaf salad, homemade salads and warm toppings",
+              "price": null,
+              "tags": []
+            },
+            {
+              "title": "DÖNER PLATTER",
+              "description": "Weekly Special · Chicken kebab meat, iceberg lettuce, tomato, cucumber, onions, French fries, Provençal and yogurt dip",
               "price": null,
               "tags": []
             }
@@ -219,16 +243,22 @@
         "de": {
           "items": [
             {
-              "title": "TORTELLINI",
-              "description": "Veggie Bowl · Basilikum Rahm Sauce, frische Kräuter, Reibkäse, Menüsalat",
+              "title": "ALOO GOBI",
+              "description": "Veggie Bowl · Curry, Kichererbsen, Kartoffeln, Blumenkohl, Zwiebeln, Couscous, Menüsalat",
               "price": null,
               "tags": [
-                "vegetarian"
+                "vegan"
               ]
             },
             {
-              "title": "SCHWEINSSCHNITZEL",
-              "description": "Traditional Bowl · Paniert, Ketchup, Mayo, Pommes rissolées, gemischtes Gemüse",
+              "title": "FLEISCHVOGEL",
+              "description": "Traditional Bowl · Rindsroulade, Jägersauce, Nudeln, Wurzel Gemüse",
+              "price": null,
+              "tags": []
+            },
+            {
+              "title": "NASI GORENG",
+              "description": "Soul Food · mit Poulet & Gemüse, Ketjap manis und Sambal, Koriander, Sojasprossen, Erdnüsse",
               "price": null,
               "tags": []
             }
@@ -237,16 +267,22 @@
         "fr": {
           "items": [
             {
-              "title": "TORTELLINI",
-              "description": "Veggie Bowl · Basilikum Rahm Sauce, frische Kräuter, Reibkäse, Menüsalat",
+              "title": "ALOO GOBI",
+              "description": "Veggie Bowl · Curry, Kichererbsen, Kartoffeln, Blumenkohl, Zwiebeln, Couscous, Menüsalat",
               "price": null,
               "tags": [
-                "vegetarian"
+                "vegan"
               ]
             },
             {
-              "title": "SCHWEINSSCHNITZEL",
-              "description": "Traditional Bowl · Paniert, Ketchup, Mayo, Pommes rissolées, gemischtes Gemüse",
+              "title": "FLEISCHVOGEL",
+              "description": "Traditional Bowl · Rindsroulade, Jägersauce, Nudeln, Wurzel Gemüse",
+              "price": null,
+              "tags": []
+            },
+            {
+              "title": "NASI GORENG",
+              "description": "Soul Food · mit Poulet & Gemüse, Ketjap manis und Sambal, Koriander, Sojasprossen, Erdnüsse",
               "price": null,
               "tags": []
             }
@@ -255,16 +291,22 @@
         "en": {
           "items": [
             {
-              "title": "TORTELLINI",
-              "description": "Veggie Bowl · Creamy basil sauce, fresh herbs, grated cheese, side salad",
+              "title": "ALOO GOBI",
+              "description": "Veggie Bowl · Curry, chickpeas, potatoes, cauliflower, onions, couscous, side salad",
               "price": null,
               "tags": [
-                "vegetarian"
+                "vegan"
               ]
             },
             {
-              "title": "Pork escalope",
-              "description": "Traditional Bowl · Breaded, ketchup, mayo, rissoles, mixed vegetables",
+              "title": "MEATBIRD",
+              "description": "Traditional Bowl · Beef roulade, hunter's sauce, pasta, root vegetables",
+              "price": null,
+              "tags": []
+            },
+            {
+              "title": "NASI GORENG",
+              "description": "Soul Food · with chicken & vegetables, ketjap manis and sambal, cilantro, bean sprouts, peanuts",
               "price": null,
               "tags": []
             }
@@ -371,19 +413,19 @@
             },
             {
               "title": "Chicken Fried Noodles",
-              "description": "Fried noodles, chicken, egg, vegetables, soy sauce",
+              "description": "Stir-fried noodles, chicken, egg, vegetables, soy sauce",
               "price": "CHF 17.00",
               "tags": []
             },
             {
-              "title": "Pad Thai (Chicken)",
+              "title": "Pad Thai (chicken)",
               "description": "Rice noodles, egg, spring onions, cashews, bean sprouts, limes",
               "price": "CHF 21.50",
               "tags": []
             },
             {
               "title": "Yellow Curry (Chicken)",
-              "description": "Mild curry with pepperoni, pineapple, potatoes, tomatoes, rice",
+              "description": "Mild curry with bell peppers, pineapple, potatoes, tomatoes, rice",
               "price": "CHF 21.50",
               "tags": []
             },
@@ -434,7 +476,7 @@
             },
             {
               "title": "CURRY VERT AVEC TOFU",
-              "description": "Curry épicé avec poivrons, ananas, pommes de terre, tomates, riz",
+              "description": "Curry épicé avec piments, ananas, pommes de terre, tomates, riz",
               "price": "CHF 21.50",
               "tags": [
                 "vegetarian"
@@ -564,7 +606,7 @@
             },
             {
               "title": "Soup of the day",
-              "description": "Varies according to offer",
+              "description": "Varies according to the offer",
               "price": "Fr. 6.00",
               "tags": []
             }
