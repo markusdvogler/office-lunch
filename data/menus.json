@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T18:55:11+00:00",
-  "date": "2026-11-30",
-  "weekday": "monday",
+  "generated_at": "2026-12-02T01:54:53+00:00",
+  "date": "2026-12-02",
+  "weekday": "wednesday",
   "restaurants": [
     {
       "id": "hortus",
@@ -25,8 +25,8 @@
         "de": {
           "items": [
             {
-              "title": "Grünes Thai-Curry (vegan)",
-              "description": "Weizennudeln, Zucchetti, Edamame, Erbsen, Kefen, Spinat, Broccoli, Paprika, Limette, Sesam, Cashew",
+              "title": "Bánh Mì (vegan)",
+              "description": "Geräucherter Tofu, Sriracha, Daikon-Rettich, Gurke, Koriander, Baguette, Blattsalat",
               "price": null,
               "tags": [
                 "vegan"
@@ -37,8 +37,8 @@
         "en": {
           "items": [
             {
-              "title": "Green Thai Curry (vegan)",
-              "description": "Wheat Noodles, Zucchini, Edamame, Peas, Snow Peas, Spinach, Broccoli, Bell Peppers, Lime, Sesame, Cashews",
+              "title": "Bánh Mì (vegan)",
+              "description": "Smoked Tofu, Sriracha, Daikon Radish, Cucumber, Cilantro, Baguette, Leaf Lettuce",
               "price": null,
               "tags": [
                 "vegan"
@@ -49,8 +49,8 @@
         "fr": {
           "items": [
             {
-              "title": "Curry thaï vert (vegan)",
-              "description": "Nouilles de blé, courgettes, edamame, petits pois, pois mange-tout, épinards, brocoli, poivrons, citron vert, sésame, noix de cajou",
+              "title": "Bánh Mì (vegan)",
+              "description": "Tofu fumé, sriracha, radis daikon, concombre, coriandre, baguette, salade verte",
               "price": null,
               "tags": [
                 "vegan"
@@ -88,9 +88,17 @@
         "de": {
           "items": [
             {
-              "title": "Gnocchetti Sardi mit Erbsli-Pesto Linsen, Trockentomaten & Parmesan-Chip",
+              "title": "Linsen-Bällchen mit Rotkraut Süsskartoffelstampf & Tartar-Sauce",
               "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
+              "tags": [
+                "vegetarian"
+              ]
+            },
+            {
+              "title": "Panierte Pouletschenkeli mit Rotkraut Süsskartoffelstampf & Tartar-Sauce",
+              "description": "inkl. Salat oder Suppe",
+              "price": "CHF 25.00",
               "tags": []
             }
           ]
@@ -98,9 +106,17 @@
         "en": {
           "items": [
             {
-              "title": "Gnocchetti Sardi with pea pesto, lentils, sun-dried tomatoes & Parmesan crisp",
+              "title": "Lentil balls with red cabbage, mashed sweet potato & tartar sauce",
               "description": "incl. salad or soup",
               "price": "CHF 22.00",
+              "tags": [
+                "vegetarian"
+              ]
+            },
+            {
+              "title": "Breaded chicken thighs with red cabbage, mashed sweet potatoes & tartar sauce",
+              "description": "incl. salad or soup",
+              "price": "CHF 25.00",
               "tags": []
             }
           ],
@@ -109,9 +125,17 @@
         "fr": {
           "items": [
             {
-              "title": "Gnocchetti sardi au pesto de petits pois, lentilles, tomates séchées et chips de parmesan",
+              "title": "Boulettes de lentilles avec chou rouge, purée de patates douces et sauce tartare",
               "description": "avec salade ou soupe",
               "price": "CHF 22.00",
+              "tags": [
+                "vegetarian"
+              ]
+            },
+            {
+              "title": "Cuisses de poulet panées avec chou rouge, purée de patates douces et sauce tartare",
+              "description": "avec salade ou soupe",
+              "price": "CHF 25.00",
               "tags": []
             }
           ],
@@ -129,16 +153,14 @@
         "de": {
           "items": [
             {
-              "title": "ALOO GOBI",
-              "description": "Glocal · Kichererbsen-Blumenkohl Curry, Kartoffeln, Zwiebel Pickles, Couscous, Menüsalat",
+              "title": "CHILI SIN CARNE",
+              "description": "Glocal · Linsen, rote Bohnen, Mais, Peperoni, Trockenreis, Maissalat, veganer Sauerrahm",
               "price": null,
-              "tags": [
-                "vegan"
-              ]
+              "tags": []
             },
             {
-              "title": "FLEISCHVOGEL",
-              "description": "Traditional · Rindsroulade, Jägersauce, Nudeln, Wurzelgemüse",
+              "title": "TRUTENSCHNITZEL",
+              "description": "Traditional · Gin-Rahmsauce, Schupfnudeln, Marktgemüse",
               "price": null,
               "tags": []
             },
@@ -159,16 +181,14 @@
         "fr": {
           "items": [
             {
-              "title": "Aloo Gobi Kichererbsen Blumenkohl Kartoffeln Curry, Port. 290g",
-              "description": "Glocal · Couscous gekocht, Zwiebeln Pickles rot, Zwiebeln, Couscous, Menüsalat mit Knorr",
+              "title": "00_01 Chili sin Carne mit Linsen",
+              "description": "Glocal · Alternative au créme fraiche, végétale, Trockenreis, vegan, Mais Salat",
               "price": null,
-              "tags": [
-                "vegan"
-              ]
+              "tags": []
             },
             {
-              "title": "Rinds Fleischvogel geschmort, Port. 200g",
-              "description": "Traditional · Teigwaren Nudeln gekocht vegan, Wurzel Gemüse geröstet",
+              "title": "Truten Schnitzel gebraten, Port. 140g / 120g",
+              "description": "Traditional · Gin Rahmsauce, Schupfnudeln, végétarien, Marktgemüse",
               "price": null,
               "tags": []
             },
@@ -189,16 +209,14 @@
         "en": {
           "items": [
             {
-              "title": "ALOO GOBI",
-              "description": "Glocal · Chickpea and Cauliflower Curry, Potatoes, Onion Pickles, Couscous, Side Salad",
+              "title": "CHILI SIN CARNE",
+              "description": "Glocal · Lentils, red beans, corn, pepperoni, dried rice, corn salad, vegan sour cream",
               "price": null,
-              "tags": [
-                "vegan"
-              ]
+              "tags": []
             },
             {
-              "title": "MEATBIRD",
-              "description": "Traditional · Beef roulade, hunter's sauce, pasta, root vegetables",
+              "title": "TURKEY SCHNITZEL",
+              "description": "Traditional · Gin cream sauce, Schupfnudeln (potato dumplings), market vegetables",
               "price": null,
               "tags": []
             },
@@ -243,22 +261,20 @@
         "de": {
           "items": [
             {
-              "title": "ALOO GOBI",
-              "description": "Veggie Bowl · Curry, Kichererbsen, Kartoffeln, Blumenkohl, Zwiebeln, Couscous, Menüsalat",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            },
-            {
-              "title": "FLEISCHVOGEL",
-              "description": "Traditional Bowl · Rindsroulade, Jägersauce, Nudeln, Wurzel Gemüse",
+              "title": "CHILI SIN CARNE",
+              "description": "Veggie Bowl · Linsen, Rote Bohnen, Mais, Peperoni, Trockenreis, Mais Salat",
               "price": null,
               "tags": []
             },
             {
-              "title": "NASI GORENG",
-              "description": "Soul Food · mit Poulet & Gemüse, Ketjap manis und Sambal, Koriander, Sojasprossen, Erdnüsse",
+              "title": "TRUTEN SCHNITZEL",
+              "description": "Traditional Bowl · Ginrahmsauce, Schupfnudeln, Marktgemüse",
+              "price": null,
+              "tags": []
+            },
+            {
+              "title": "PENNE ALFREDO",
+              "description": "Soul Food · Penne Pasta, Poulet, Dörrtomaten, Basilikum, Rahmsauce,, Zitrone",
               "price": null,
               "tags": []
             }
@@ -267,22 +283,20 @@
         "fr": {
           "items": [
             {
-              "title": "ALOO GOBI",
-              "description": "Veggie Bowl · Curry, Kichererbsen, Kartoffeln, Blumenkohl, Zwiebeln, Couscous, Menüsalat",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            },
-            {
-              "title": "FLEISCHVOGEL",
-              "description": "Traditional Bowl · Rindsroulade, Jägersauce, Nudeln, Wurzel Gemüse",
+              "title": "CHILI SIN CARNE",
+              "description": "Veggie Bowl · Linsen, Rote Bohnen, Mais, Peperoni, Trockenreis, Mais Salat",
               "price": null,
               "tags": []
             },
             {
-              "title": "NASI GORENG",
-              "description": "Soul Food · mit Poulet & Gemüse, Ketjap manis und Sambal, Koriander, Sojasprossen, Erdnüsse",
+              "title": "TRUTEN SCHNITZEL",
+              "description": "Traditional Bowl · Ginrahmsauce, Schupfnudeln, Marktgemüse",
+              "price": null,
+              "tags": []
+            },
+            {
+              "title": "PENNE ALFREDO",
+              "description": "Soul Food · Penne Pasta, Poulet, Dörrtomaten, Basilikum, Rahmsauce,, Zitrone",
               "price": null,
               "tags": []
             }
@@ -291,22 +305,20 @@
         "en": {
           "items": [
             {
-              "title": "ALOO GOBI",
-              "description": "Veggie Bowl · Curry, chickpeas, potatoes, cauliflower, onions, couscous, side salad",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            },
-            {
-              "title": "MEATBIRD",
-              "description": "Traditional Bowl · Beef roulade, hunter's sauce, pasta, root vegetables",
+              "title": "CHILI SIN CARNE",
+              "description": "Veggie Bowl · Lentils, Kidney Beans, Corn, Peppers, Dried Rice, Corn Salad",
               "price": null,
               "tags": []
             },
             {
-              "title": "NASI GORENG",
-              "description": "Soul Food · with chicken & vegetables, ketjap manis and sambal, cilantro, bean sprouts, peanuts",
+              "title": "TURKEY SCHNITZEL",
+              "description": "Traditional Bowl · Gin cream sauce, Schupfnudeln (potato dumplings), market vegetables",
+              "price": null,
+              "tags": []
+            },
+            {
+              "title": "PENNE ALFREDO",
+              "description": "Soul Food · Penne pasta, chicken, sun-dried tomatoes, basil, cream sauce, lemon",
               "price": null,
               "tags": []
             }
@@ -413,19 +425,19 @@
             },
             {
               "title": "Chicken Fried Noodles",
-              "description": "Stir-fried noodles, chicken, egg, vegetables, soy sauce",
+              "description": "Fried noodles, chicken, egg, vegetables, soy sauce",
               "price": "CHF 17.00",
               "tags": []
             },
             {
-              "title": "Pad Thai (chicken)",
+              "title": "Pad Thai (Chicken)",
               "description": "Rice noodles, egg, spring onions, cashews, bean sprouts, limes",
               "price": "CHF 21.50",
               "tags": []
             },
             {
               "title": "Yellow Curry (Chicken)",
-              "description": "Mild curry with bell peppers, pineapple, potatoes, tomatoes, rice",
+              "description": "Mild curry with pepperoni, pineapple, potatoes, tomatoes, rice",
               "price": "CHF 21.50",
               "tags": []
             },
@@ -606,7 +618,7 @@
             },
             {
               "title": "Soup of the day",
-              "description": "Varies according to the offer",
+              "description": "Varies according to offer",
               "price": "Fr. 6.00",
               "tags": []
             }
@@ -623,7 +635,7 @@
             },
             {
               "title": "Assiette fitness au saumon",
-              "description": "Filet de saumon poêlé avec salade d’accompagnement colorée",
+              "description": "Filet de saumon poêlé avec salade composée en accompagnement",
               "price": "Fr. 18.00",
               "tags": []
             },
