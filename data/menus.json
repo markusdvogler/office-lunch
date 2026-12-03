@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T01:54:53+00:00",
-  "date": "2026-12-02",
-  "weekday": "wednesday",
+  "generated_at": "2026-12-03T06:50:53+00:00",
+  "date": "2026-12-03",
+  "weekday": "thursday",
   "restaurants": [
     {
       "id": "hortus",
@@ -25,36 +25,30 @@
         "de": {
           "items": [
             {
-              "title": "Bánh Mì (vegan)",
-              "description": "Geräucherter Tofu, Sriracha, Daikon-Rettich, Gurke, Koriander, Baguette, Blattsalat",
+              "title": "Kürbisrisotto",
+              "description": "Butternuss, Gerösteter Hokkaido, Mascarpone, Hausgemachter Senf, Brunnenkresse",
               "price": null,
-              "tags": [
-                "vegan"
-              ]
+              "tags": []
             }
           ]
         },
         "en": {
           "items": [
             {
-              "title": "Bánh Mì (vegan)",
-              "description": "Smoked Tofu, Sriracha, Daikon Radish, Cucumber, Cilantro, Baguette, Leaf Lettuce",
+              "title": "Pumpkin Risotto",
+              "description": "Butternut Squash, Roasted Hokkaido Squash, Mascarpone, Homemade Mustard, Watercress",
               "price": null,
-              "tags": [
-                "vegan"
-              ]
+              "tags": []
             }
           ]
         },
         "fr": {
           "items": [
             {
-              "title": "Bánh Mì (vegan)",
-              "description": "Tofu fumé, sriracha, radis daikon, concombre, coriandre, baguette, salade verte",
+              "title": "Risotto au potiron",
+              "description": "Courge butternut, potiron Hokkaido rôti, mascarpone, moutarde maison, cresson de fontaine",
               "price": null,
-              "tags": [
-                "vegan"
-              ]
+              "tags": []
             }
           ],
           "translated_from": "de"
@@ -88,17 +82,9 @@
         "de": {
           "items": [
             {
-              "title": "Linsen-Bällchen mit Rotkraut Süsskartoffelstampf & Tartar-Sauce",
+              "title": "Lauch-Risotto mit geschmortem Kürbis gerösteten Baumnüssen & Kräutersalat",
               "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
-              "tags": [
-                "vegetarian"
-              ]
-            },
-            {
-              "title": "Panierte Pouletschenkeli mit Rotkraut Süsskartoffelstampf & Tartar-Sauce",
-              "description": "inkl. Salat oder Suppe",
-              "price": "CHF 25.00",
               "tags": []
             }
           ]
@@ -106,17 +92,9 @@
         "en": {
           "items": [
             {
-              "title": "Lentil balls with red cabbage, mashed sweet potato & tartar sauce",
+              "title": "Leek risotto with braised squash, toasted walnuts & herb salad",
               "description": "incl. salad or soup",
               "price": "CHF 22.00",
-              "tags": [
-                "vegetarian"
-              ]
-            },
-            {
-              "title": "Breaded chicken thighs with red cabbage, mashed sweet potatoes & tartar sauce",
-              "description": "incl. salad or soup",
-              "price": "CHF 25.00",
               "tags": []
             }
           ],
@@ -125,17 +103,9 @@
         "fr": {
           "items": [
             {
-              "title": "Boulettes de lentilles avec chou rouge, purée de patates douces et sauce tartare",
+              "title": "Risotto aux poireaux avec potiron braisé, noix grillées et salade d’herbes aromatiques",
               "description": "avec salade ou soupe",
               "price": "CHF 22.00",
-              "tags": [
-                "vegetarian"
-              ]
-            },
-            {
-              "title": "Cuisses de poulet panées avec chou rouge, purée de patates douces et sauce tartare",
-              "description": "avec salade ou soupe",
-              "price": "CHF 25.00",
               "tags": []
             }
           ],
@@ -153,14 +123,16 @@
         "de": {
           "items": [
             {
-              "title": "CHILI SIN CARNE",
-              "description": "Glocal · Linsen, rote Bohnen, Mais, Peperoni, Trockenreis, Maissalat, veganer Sauerrahm",
+              "title": "TEXAN BBQ BOWL",
+              "description": "Glocal · Kartoffel Wedges, Maiskolben, Rainbow Slaw,  BBQ Sauce, Eisberg Salat, Cannellini Bohnen",
               "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             },
             {
-              "title": "TRUTENSCHNITZEL",
-              "description": "Traditional · Gin-Rahmsauce, Schupfnudeln, Marktgemüse",
+              "title": "REGENBOGENFORELLE",
+              "description": "Traditional · Sauce Vierge, Pilaw Reis, provenzalische Tomate",
               "price": null,
               "tags": []
             },
@@ -181,14 +153,16 @@
         "fr": {
           "items": [
             {
-              "title": "00_01 Chili sin Carne mit Linsen",
-              "description": "Glocal · Alternative au créme fraiche, végétale, Trockenreis, vegan, Mais Salat",
+              "title": "Kartoffel Wedges frittiert",
+              "description": "Glocal · Maiskolben Cajun grilliert, Port. 100g, Rainbow Slaw vegan, Barbecue BBQ Sauce vegan, Laitue iceberg, Baked Beans Cannellini Bohnen Tomaten Sauce",
               "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             },
             {
-              "title": "Truten Schnitzel gebraten, Port. 140g / 120g",
-              "description": "Traditional · Gin Rahmsauce, Schupfnudeln, végétarien, Marktgemüse",
+              "title": "Lachsforellenfilet pochiert, Port. 160g",
+              "description": "Traditional · Vierge Sauce, Pilaw Reis mit Lauch, Tomaten Provençale",
               "price": null,
               "tags": []
             },
@@ -209,20 +183,22 @@
         "en": {
           "items": [
             {
-              "title": "CHILI SIN CARNE",
-              "description": "Glocal · Lentils, red beans, corn, pepperoni, dried rice, corn salad, vegan sour cream",
+              "title": "TEXAN BBQ BOWL",
+              "description": "Glocal · Potato wedges, corn on the cob, rainbow slaw, BBQ sauce, iceberg lettuce, cannellini beans",
               "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             },
             {
-              "title": "TURKEY SCHNITZEL",
-              "description": "Traditional · Gin cream sauce, Schupfnudeln (potato dumplings), market vegetables",
+              "title": "rainbow trout",
+              "description": "Traditional · Sauce vierge, pilaf rice, Provençal tomato",
               "price": null,
               "tags": []
             },
             {
               "title": "SEASONAL SALAD BAR: Tell us",
-              "description": "Salads · What you want on your plate!, leaf salad, homemade salads and warm toppings",
+              "description": "Salads · What you want on your plate!, leaf lettuce, homemade salads and warm toppings",
               "price": null,
               "tags": []
             },
@@ -261,20 +237,22 @@
         "de": {
           "items": [
             {
-              "title": "CHILI SIN CARNE",
-              "description": "Veggie Bowl · Linsen, Rote Bohnen, Mais, Peperoni, Trockenreis, Mais Salat",
+              "title": "TEXAN BBQ BOWL",
+              "description": "Veggie Bowl · Kartoffelwedges, Maiskolben, Rainbow Slaw,  BBQ Sauce, Eisbersalat, Cannellinibohnen",
+              "price": null,
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "title": "REGENBOGENFORELLE",
+              "description": "Traditional Bowl · Sauce Vierge, Pilawreis, Provenzalische Tomaten",
               "price": null,
               "tags": []
             },
             {
-              "title": "TRUTEN SCHNITZEL",
-              "description": "Traditional Bowl · Ginrahmsauce, Schupfnudeln, Marktgemüse",
-              "price": null,
-              "tags": []
-            },
-            {
-              "title": "PENNE ALFREDO",
-              "description": "Soul Food · Penne Pasta, Poulet, Dörrtomaten, Basilikum, Rahmsauce,, Zitrone",
+              "title": "BEEFBURGER",
+              "description": "Soul Food · mit Speck und Cheddar, Pommes frites",
               "price": null,
               "tags": []
             }
@@ -283,20 +261,22 @@
         "fr": {
           "items": [
             {
-              "title": "CHILI SIN CARNE",
-              "description": "Veggie Bowl · Linsen, Rote Bohnen, Mais, Peperoni, Trockenreis, Mais Salat",
+              "title": "TEXAN BBQ BOWL",
+              "description": "Veggie Bowl · Kartoffelwedges, Maiskolben, Rainbow Slaw,  BBQ Sauce, Eisbersalat, Cannellinibohnen",
+              "price": null,
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "title": "REGENBOGENFORELLE",
+              "description": "Traditional Bowl · Sauce Vierge, Pilawreis, Provenzalische Tomaten",
               "price": null,
               "tags": []
             },
             {
-              "title": "TRUTEN SCHNITZEL",
-              "description": "Traditional Bowl · Ginrahmsauce, Schupfnudeln, Marktgemüse",
-              "price": null,
-              "tags": []
-            },
-            {
-              "title": "PENNE ALFREDO",
-              "description": "Soul Food · Penne Pasta, Poulet, Dörrtomaten, Basilikum, Rahmsauce,, Zitrone",
+              "title": "BEEFBURGER",
+              "description": "Soul Food · mit Speck und Cheddar, Pommes frites",
               "price": null,
               "tags": []
             }
@@ -305,20 +285,22 @@
         "en": {
           "items": [
             {
-              "title": "CHILI SIN CARNE",
-              "description": "Veggie Bowl · Lentils, Kidney Beans, Corn, Peppers, Dried Rice, Corn Salad",
+              "title": "TEXAN BBQ BOWL",
+              "description": "Veggie Bowl · Potato wedges, corn on the cob, rainbow slaw, BBQ sauce, iceberg lettuce, cannellini beans",
+              "price": null,
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
+              "title": "rainbow trout",
+              "description": "Traditional Bowl · Sauce Vierge, Pilaf Rice, Provençal Tomatoes",
               "price": null,
               "tags": []
             },
             {
-              "title": "TURKEY SCHNITZEL",
-              "description": "Traditional Bowl · Gin cream sauce, Schupfnudeln (potato dumplings), market vegetables",
-              "price": null,
-              "tags": []
-            },
-            {
-              "title": "PENNE ALFREDO",
-              "description": "Soul Food · Penne pasta, chicken, sun-dried tomatoes, basil, cream sauce, lemon",
+              "title": "BEEF BURGER",
+              "description": "Soul food · with bacon and cheddar, French fries",
               "price": null,
               "tags": []
             }
@@ -424,7 +406,7 @@
               ]
             },
             {
-              "title": "Chicken Fried Noodles",
+              "title": "Chicken and Fried Noodles",
               "description": "Fried noodles, chicken, egg, vegetables, soy sauce",
               "price": "CHF 17.00",
               "tags": []
@@ -618,7 +600,7 @@
             },
             {
               "title": "Soup of the day",
-              "description": "Varies according to offer",
+              "description": "Varies according to the offer",
               "price": "Fr. 6.00",
               "tags": []
             }
