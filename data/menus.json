@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T06:50:53+00:00",
-  "date": "2026-12-03",
-  "weekday": "thursday",
+  "generated_at": "2026-12-04T14:38:18+00:00",
+  "date": "2026-12-04",
+  "weekday": "friday",
   "restaurants": [
     {
       "id": "hortus",
@@ -25,30 +25,36 @@
         "de": {
           "items": [
             {
-              "title": "Kürbisrisotto",
-              "description": "Butternuss, Gerösteter Hokkaido, Mascarpone, Hausgemachter Senf, Brunnenkresse",
+              "title": "Tantanmen Ramen (vegan)",
+              "description": "Ackerbohnen-Hack, Chili, Knoblauch, Ramen-Nudeln, Pak Choi, Mais, Erdnüsse, Frühlingszwiebeln",
               "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             }
           ]
         },
         "en": {
           "items": [
             {
-              "title": "Pumpkin Risotto",
-              "description": "Butternut Squash, Roasted Hokkaido Squash, Mascarpone, Homemade Mustard, Watercress",
+              "title": "Tantanmen Ramen (vegan)",
+              "description": "Fava Bean Mince, Chili, Garlic, Ramen Noodles, Pak Choi, Corn, Peanuts, Spring Onions",
               "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             }
           ]
         },
         "fr": {
           "items": [
             {
-              "title": "Risotto au potiron",
-              "description": "Courge butternut, potiron Hokkaido rôti, mascarpone, moutarde maison, cresson de fontaine",
+              "title": "Ramen tantanmen (vegan)",
+              "description": "Hachis de fèves, piment, ail, nouilles ramen, pak choï, maïs, cacahuètes, oignons nouveaux",
               "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             }
           ],
           "translated_from": "de"
@@ -82,7 +88,7 @@
         "de": {
           "items": [
             {
-              "title": "Lauch-Risotto mit geschmortem Kürbis gerösteten Baumnüssen & Kräutersalat",
+              "title": "Samosa mit Kartoffeln, Erbsen Karotten-Salat & Jogurt",
               "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
               "tags": []
@@ -92,7 +98,7 @@
         "en": {
           "items": [
             {
-              "title": "Leek risotto with braised squash, toasted walnuts & herb salad",
+              "title": "Samosa with potatoes, peas, carrot salad & yogurt",
               "description": "incl. salad or soup",
               "price": "CHF 22.00",
               "tags": []
@@ -103,7 +109,7 @@
         "fr": {
           "items": [
             {
-              "title": "Risotto aux poireaux avec potiron braisé, noix grillées et salade d’herbes aromatiques",
+              "title": "Samosa aux pommes de terre, salade de pois et de carottes et yaourt",
               "description": "avec salade ou soupe",
               "price": "CHF 22.00",
               "tags": []
@@ -112,7 +118,7 @@
           "translated_from": "de"
         }
       },
-      "pdf_url": "https://biobistro.bsb.ch/volumes/resources/Gastronomie_Restaurants_Menueplan/Bio-Bistro/26KW-49.pdf",
+      "pdf_url": "https://biobistro.bsb.ch/volumes/resources/Gastronomie_Restaurants_Menueplan/Bio-Bistro/26KW-50.pdf",
       "error": null
     },
     {
@@ -123,16 +129,16 @@
         "de": {
           "items": [
             {
-              "title": "TEXAN BBQ BOWL",
-              "description": "Glocal · Kartoffel Wedges, Maiskolben, Rainbow Slaw,  BBQ Sauce, Eisberg Salat, Cannellini Bohnen",
+              "title": "KÜRBIS AGNOLOTTI",
+              "description": "Glocal · Pilz-Rahmsauce, geriebener Grana Padano, Menüsalat",
               "price": null,
               "tags": [
-                "vegan"
+                "vegetarian"
               ]
             },
             {
-              "title": "REGENBOGENFORELLE",
-              "description": "Traditional · Sauce Vierge, Pilaw Reis, provenzalische Tomate",
+              "title": "DÖNER TELLER",
+              "description": "Traditional · Poulet Kebabfleisch, Eisberg Salat, Tomate, Gurke, Zwiebeln, Pommes frites, provenzalischer und Joghurt Dip",
               "price": null,
               "tags": []
             },
@@ -141,28 +147,22 @@
               "description": "Salate · was Sie auf Ihrem Teller haben möchten!, Blattsalat, hausgemachte Salate und warme Toppings",
               "price": null,
               "tags": []
-            },
-            {
-              "title": "DÖNER TELLER",
-              "description": "Weekly Special · Poulet Kebabfleisch, Eisberg Salat, Tomate, Gurke, Zwiebeln, Pommes frites, provenzalischer und Joghurt Dip",
-              "price": null,
-              "tags": []
             }
           ]
         },
         "fr": {
           "items": [
             {
-              "title": "Kartoffel Wedges frittiert",
-              "description": "Glocal · Maiskolben Cajun grilliert, Port. 100g, Rainbow Slaw vegan, Barbecue BBQ Sauce vegan, Laitue iceberg, Baked Beans Cannellini Bohnen Tomaten Sauce",
+              "title": "Kürbisravioli idorsia",
+              "description": "Glocal · Champignon Rahmsauce mit demi glacepulver, Grana Padano gerieben 10 Port. à 20g, Menüsalat mit Knorr",
               "price": null,
               "tags": [
-                "vegan"
+                "vegetarian"
               ]
             },
             {
-              "title": "Lachsforellenfilet pochiert, Port. 160g",
-              "description": "Traditional · Vierge Sauce, Pilaw Reis mit Lauch, Tomaten Provençale",
+              "title": "Haut de cuisse de poulet rôti, port. à 160g",
+              "description": "Traditional · Gemüse Rohkost Salat, Sauce cocktail, Pommes frites, Sauce au yaourt kebab",
               "price": null,
               "tags": []
             },
@@ -171,40 +171,28 @@
               "description": "Salate · Salade de carottes, Salade de concombre à l’aneth, Salade de betterave rouge, Taboulé, port. à 200g, Sauce à salade au vinaigre balsamique",
               "price": null,
               "tags": []
-            },
-            {
-              "title": "Haut de cuisse de poulet rôti, port. à 160g",
-              "description": "Weekly Special · Gemüse Rohkost Salat, Sauce cocktail, Pommes frites, Sauce au yaourt kebab",
-              "price": null,
-              "tags": []
             }
           ]
         },
         "en": {
           "items": [
             {
-              "title": "TEXAN BBQ BOWL",
-              "description": "Glocal · Potato wedges, corn on the cob, rainbow slaw, BBQ sauce, iceberg lettuce, cannellini beans",
+              "title": "PUMPKIN AGNOLOTTI",
+              "description": "Glocal · Creamy mushroom sauce, grated Grana Padano, side salad",
               "price": null,
               "tags": [
-                "vegan"
+                "vegetarian"
               ]
             },
             {
-              "title": "rainbow trout",
-              "description": "Traditional · Sauce vierge, pilaf rice, Provençal tomato",
+              "title": "DÖNER PLATTER",
+              "description": "Traditional · Chicken kebab meat, iceberg lettuce, tomato, cucumber, onions, French fries, Provençal and yogurt dip",
               "price": null,
               "tags": []
             },
             {
               "title": "SEASONAL SALAD BAR: Tell us",
               "description": "Salads · What you want on your plate!, leaf lettuce, homemade salads and warm toppings",
-              "price": null,
-              "tags": []
-            },
-            {
-              "title": "DÖNER PLATTER",
-              "description": "Weekly Special · Chicken kebab meat, iceberg lettuce, tomato, cucumber, onions, French fries, Provençal and yogurt dip",
               "price": null,
               "tags": []
             }
@@ -237,22 +225,16 @@
         "de": {
           "items": [
             {
-              "title": "TEXAN BBQ BOWL",
-              "description": "Veggie Bowl · Kartoffelwedges, Maiskolben, Rainbow Slaw,  BBQ Sauce, Eisbersalat, Cannellinibohnen",
+              "title": "TOFU RED THAI CURRY",
+              "description": "Veggie Bowl · Jasmin Reis",
               "price": null,
               "tags": [
-                "vegan"
+                "vegetarian"
               ]
             },
             {
-              "title": "REGENBOGENFORELLE",
-              "description": "Traditional Bowl · Sauce Vierge, Pilawreis, Provenzalische Tomaten",
-              "price": null,
-              "tags": []
-            },
-            {
-              "title": "BEEFBURGER",
-              "description": "Soul Food · mit Speck und Cheddar, Pommes frites",
+              "title": "CIPOLLATA SPIESS",
+              "description": "Traditional Bowl · Madeirasauce, Röstikroketten, Menüsalat",
               "price": null,
               "tags": []
             }
@@ -261,22 +243,16 @@
         "fr": {
           "items": [
             {
-              "title": "TEXAN BBQ BOWL",
-              "description": "Veggie Bowl · Kartoffelwedges, Maiskolben, Rainbow Slaw,  BBQ Sauce, Eisbersalat, Cannellinibohnen",
+              "title": "TOFU RED THAI CURRY",
+              "description": "Veggie Bowl · Jasmin Reis",
               "price": null,
               "tags": [
-                "vegan"
+                "vegetarian"
               ]
             },
             {
-              "title": "REGENBOGENFORELLE",
-              "description": "Traditional Bowl · Sauce Vierge, Pilawreis, Provenzalische Tomaten",
-              "price": null,
-              "tags": []
-            },
-            {
-              "title": "BEEFBURGER",
-              "description": "Soul Food · mit Speck und Cheddar, Pommes frites",
+              "title": "CIPOLLATA SPIESS",
+              "description": "Traditional Bowl · Madeirasauce, Röstikroketten, Menüsalat",
               "price": null,
               "tags": []
             }
@@ -285,22 +261,16 @@
         "en": {
           "items": [
             {
-              "title": "TEXAN BBQ BOWL",
-              "description": "Veggie Bowl · Potato wedges, corn on the cob, rainbow slaw, BBQ sauce, iceberg lettuce, cannellini beans",
+              "title": "TOFU RED THAI CURRY",
+              "description": "Veggie Bowl · Jasmine Rice",
               "price": null,
               "tags": [
-                "vegan"
+                "vegetarian"
               ]
             },
             {
-              "title": "rainbow trout",
-              "description": "Traditional Bowl · Sauce Vierge, Pilaf Rice, Provençal Tomatoes",
-              "price": null,
-              "tags": []
-            },
-            {
-              "title": "BEEF BURGER",
-              "description": "Soul food · with bacon and cheddar, French fries",
+              "title": "CIPOLLATA SKEWER",
+              "description": "Traditional Bowl · Madeira sauce, rösti croquettes, side salad",
               "price": null,
               "tags": []
             }
@@ -406,7 +376,7 @@
               ]
             },
             {
-              "title": "Chicken and Fried Noodles",
+              "title": "Chicken Fried Noodles",
               "description": "Fried noodles, chicken, egg, vegetables, soy sauce",
               "price": "CHF 17.00",
               "tags": []
@@ -419,7 +389,7 @@
             },
             {
               "title": "Yellow Curry (Chicken)",
-              "description": "Mild curry with pepperoni, pineapple, potatoes, tomatoes, rice",
+              "description": "Mild curry with bell peppers, pineapple, potatoes, tomatoes, rice",
               "price": "CHF 21.50",
               "tags": []
             },
@@ -610,14 +580,14 @@
         "fr": {
           "items": [
             {
-              "title": "Assiette fitness au poulet",
-              "description": "Blanc de poulet grillé avec salade composée en accompagnement",
+              "title": "Assiette fitness avec poulet",
+              "description": "Blanc de poulet grillé avec salade d’accompagnement colorée",
               "price": "Fr. 16.50",
               "tags": []
             },
             {
               "title": "Assiette fitness au saumon",
-              "description": "Filet de saumon poêlé avec salade composée en accompagnement",
+              "description": "Filet de saumon poêlé avec salade d’accompagnement colorée",
               "price": "Fr. 18.00",
               "tags": []
             },
