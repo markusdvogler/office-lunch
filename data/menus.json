@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T18:58:14+00:00",
-  "date": "2026-12-07",
-  "weekday": "monday",
+  "generated_at": "2026-12-08T18:00:29+00:00",
+  "date": "2026-12-08",
+  "weekday": "tuesday",
   "restaurants": [
     {
       "id": "hortus",
@@ -25,36 +25,30 @@
         "de": {
           "items": [
             {
-              "title": "Planted Satay Bowl (vegan)",
-              "description": "Chili, Kokosmilch, Reis, Ajat Dtaeng Gwa Salat, Sesam, Koriander",
+              "title": "Zürcher Pilzgeschnetzeltes",
+              "description": "Champignons, Karotten, Bechamel, Hausgemachte Rösti, Blattsalat, Sprossen",
               "price": null,
-              "tags": [
-                "vegan"
-              ]
+              "tags": []
             }
           ]
         },
         "en": {
           "items": [
             {
-              "title": "Planted Satay Bowl (vegan)",
-              "description": "Chili, Coconut Milk, Rice, Ajat Dtaeng Gwa Salad, Sesame, Cilantro",
+              "title": "Zurich-Style Mushroom Stir-Fry",
+              "description": "Sliced Mushrooms, Carrots, Béchamel Sauce, Homemade Rösti, Leaf Lettuce, Sprouts",
               "price": null,
-              "tags": [
-                "vegan"
-              ]
+              "tags": []
             }
           ]
         },
         "fr": {
           "items": [
             {
-              "title": "Bowl saté Planted (vegan)",
-              "description": "Piment, lait de coco, riz, salade Ajat Dtaeng Gwa, sésame, coriandre",
+              "title": "Émincé aux champignons à la zurichoise",
+              "description": "Champignons, carottes, béchamel, rösti maison, salade verte, germes",
               "price": null,
-              "tags": [
-                "vegan"
-              ]
+              "tags": []
             }
           ],
           "translated_from": "de"
@@ -88,7 +82,7 @@
         "de": {
           "items": [
             {
-              "title": "Älpler Makronen mit Kartoffeln confierten Zwiebeln & Apfel-Quittenmus",
+              "title": "Polenta-Bällchen mit Krautstiel sautierten Kräuterseitlingen & Tomaten-Sugo",
               "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
               "tags": []
@@ -98,7 +92,7 @@
         "en": {
           "items": [
             {
-              "title": "Alpine macaroons with potatoes, confit onions & apple-quince purée",
+              "title": "Polenta balls with chard and sautéed king oyster mushrooms & tomato sauce",
               "description": "incl. salad or soup",
               "price": "CHF 22.00",
               "tags": []
@@ -109,7 +103,7 @@
         "fr": {
           "items": [
             {
-              "title": "Macarons alpins avec pommes de terre, oignons confits et compote de pommes et de coings",
+              "title": "Boulettes de polenta avec des pleurotes en coquille sautées aux blettes et sauce tomate",
               "description": "avec salade ou soupe",
               "price": "CHF 22.00",
               "tags": []
@@ -129,90 +123,60 @@
         "de": {
           "items": [
             {
-              "title": "ZÜRCHER ART",
-              "description": "Mittagsverpflegung~Hauptspeisen~Glocal · Planted Streifen, Champignon Sauce, Rösti, Erbsen und Rübli",
+              "title": "GEMÜSE PAKORA",
+              "description": "Mittagsverpflegung~Hauptspeisen~Glocal · Soja Joghurt mit Pfefferminze, Randen-Couscous, Zucchetti",
               "price": null,
               "tags": [
                 "vegan"
               ]
             },
             {
-              "title": "SPAGHETTI CARBONARA",
-              "description": "Mittagsverpflegung~Hauptspeisen~Traditional · Speck, Schinken, Rahm, Reibkäse, Menüsalat",
-              "price": null,
-              "tags": []
-            },
-            {
               "title": "SAISONALE SALATBAR: sagen Sie uns",
               "description": "Mittagsverpflegung~Hauptspeisen~Salate · was Sie auf Ihrem Teller haben möchten!, Blattsalat, hausgemachte Salate & warme Toppings",
               "price": null,
-              "tags": []
-            },
-            {
-              "title": "DELUXE BURGER",
-              "description": "Mittagsverpflegung~Hauptspeisen~Weekly Special · Rind, Raclette Käse, Rainbow Slaw, Trüffel-Mayonnaise, Essiggurke, Röstzwiebeln, Pommes frites",
-              "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             }
           ]
         },
         "fr": {
           "items": [
             {
-              "title": "Planted Geschnetzeltes Champignon Sauce Zürcher Art, Port. 180g",
-              "description": "Mittagsverpflegung~Hauptspeisen~Glocal · Rösti vegan, Champignonsauce, Erbsli und Rüebli vegan",
+              "title": "Randen Cous- Cous Basis",
+              "description": "Mittagsverpflegung~Hauptspeisen~Glocal · Soja Joghurt mit Pfefferminze, Port. 30g, Zuchetti sautiert, Gemüse Pakora Bianchi Art 62590",
               "price": null,
               "tags": [
                 "vegan"
               ]
             },
             {
-              "title": "Teigwaren Spaghetti gekocht",
-              "description": "Mittagsverpflegung~Hauptspeisen~Traditional · Carbonara Sauce, Grande Capo, Fromage italien à pâte dure, Menüsalat mit Knorr",
-              "price": null,
-              "tags": []
-            },
-            {
               "title": "Blattsalat Mischung Salat Bowl",
               "description": "Mittagsverpflegung~Hauptspeisen~Salate · Salade de betterave rouge, Salade de carottes, Salade de concombres, Taboulé, port. à 200g, Sauce à salade au vinaigre balsamique",
               "price": null,
-              "tags": []
-            },
-            {
-              "title": "Rinds Burger mit Cheddar Käse, Port. 320g",
-              "description": "Mittagsverpflegung~Hauptspeisen~Weekly Special · Rainbow Slaw, Sauce cocktail, Pommes frites",
-              "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             }
           ]
         },
         "en": {
           "items": [
             {
-              "title": "ZURICH STYLE",
-              "description": "Lunch~Main Courses~Glocal · Planted strips, mushroom sauce, rösti, peas and carrots",
+              "title": "VEGETABLE PAKORA",
+              "description": "Lunch~Main Dishes~Glocal · Soy yogurt with peppermint, beet couscous, zucchini",
               "price": null,
               "tags": [
                 "vegan"
               ]
             },
             {
-              "title": "SPAGHETTI CARBONARA",
-              "description": "Lunch~Main Courses~Traditional · Bacon, ham, cream, grated cheese, side salad",
-              "price": null,
-              "tags": []
-            },
-            {
               "title": "SEASONAL SALAD BAR: Tell us",
-              "description": "Lunch~Main Courses~Salads · What you want on your plate!, Leafy salad, homemade salads & warm toppings",
+              "description": "Lunch~Main Courses~Salads · Whatever you want on your plate!, Leafy salad, homemade salads & warm toppings",
               "price": null,
-              "tags": []
-            },
-            {
-              "title": "DELUXE BURGER",
-              "description": "Lunch~Main Courses~Weekly Special · Beef, Raclette Cheese, Rainbow Slaw, Truffle Mayonnaise, Pickled Cucumber, Fried Onions, French Fries",
-              "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             }
           ],
           "translated_from": "de"
@@ -243,8 +207,8 @@
         "de": {
           "items": [
             {
-              "title": "ZÜRCHER ART",
-              "description": "Mittagsverpflegung~Hauptspeisen~Veggie Bowl · Planted Streifen, Champignonsauce, Rösti, Erbsen & Karotten",
+              "title": "GEMÜSE PAKORA",
+              "description": "Mittagsverpflegung~Hauptspeisen~Veggie Bowl · Pfefferminzsauce, Randencouscous, Zuchetti",
               "price": null,
               "tags": [
                 "vegan"
@@ -255,8 +219,8 @@
         "fr": {
           "items": [
             {
-              "title": "ZÜRCHER ART",
-              "description": "Mittagsverpflegung~Hauptspeisen~Veggie Bowl · Planted Streifen, Champignonsauce, Rösti, Erbsen & Karotten",
+              "title": "Randen Cous- Cous Basis",
+              "description": "Mittagsverpflegung~Hauptspeisen~Veggie Bowl · Pfefferminzsauce, Randencouscous, Zuchetti",
               "price": null,
               "tags": [
                 "vegan"
@@ -267,8 +231,8 @@
         "en": {
           "items": [
             {
-              "title": "ZURICH STYLE",
-              "description": "Lunch~Main Courses~Veggie Bowl · Planted strips, mushroom sauce, rösti, peas & carrots",
+              "title": "VEGETABLE PAKORA",
+              "description": "Lunch~Main Courses~Veggie Bowl · Mint Sauce, Beetroot Couscous, Zucchini",
               "price": null,
               "tags": [
                 "vegan"
@@ -376,13 +340,13 @@
               ]
             },
             {
-              "title": "Chicken Fried Noodles",
+              "title": "Chicken and Fried Noodles",
               "description": "Fried noodles, chicken, egg, vegetables, soy sauce",
               "price": "CHF 17.00",
               "tags": []
             },
             {
-              "title": "Pad Thai (Chicken)",
+              "title": "Pad Thai (chicken)",
               "description": "Rice noodles, egg, spring onions, cashews, bean sprouts, limes",
               "price": "CHF 21.50",
               "tags": []
@@ -580,14 +544,14 @@
         "fr": {
           "items": [
             {
-              "title": "Assiette fitness avec poulet",
+              "title": "Assiette fitness au poulet",
               "description": "Blanc de poulet grillé avec salade composée en accompagnement",
               "price": "Fr. 16.50",
               "tags": []
             },
             {
               "title": "Assiette fitness au saumon",
-              "description": "Filet de saumon poêlé avec salade d’accompagnement colorée",
+              "description": "Filet de saumon poêlé accompagné d’une salade composée",
               "price": "Fr. 18.00",
               "tags": []
             },
