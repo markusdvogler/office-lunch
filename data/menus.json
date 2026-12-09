@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T18:00:29+00:00",
-  "date": "2026-12-08",
-  "weekday": "tuesday",
+  "generated_at": "2026-12-09T20:28:17+00:00",
+  "date": "2026-12-09",
+  "weekday": "wednesday",
   "restaurants": [
     {
       "id": "hortus",
@@ -25,30 +25,36 @@
         "de": {
           "items": [
             {
-              "title": "Zürcher Pilzgeschnetzeltes",
-              "description": "Champignons, Karotten, Bechamel, Hausgemachte Rösti, Blattsalat, Sprossen",
+              "title": "Rotes Thai-Curry (vegan)",
+              "description": "Basmatireis, Blumenkohl, Tofu, Broccoli, Frühlingszwiebeln, Sojasprossen, Ingwer-Karotten-Relish",
               "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             }
           ]
         },
         "en": {
           "items": [
             {
-              "title": "Zurich-Style Mushroom Stir-Fry",
-              "description": "Sliced Mushrooms, Carrots, Béchamel Sauce, Homemade Rösti, Leaf Lettuce, Sprouts",
+              "title": "Red Thai Curry (vegan)",
+              "description": "Basmati Rice, Cauliflower, Tofu, Broccoli, Spring Onions, Bean Sprouts, Ginger-Carrot Relish",
               "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             }
           ]
         },
         "fr": {
           "items": [
             {
-              "title": "Émincé aux champignons à la zurichoise",
-              "description": "Champignons, carottes, béchamel, rösti maison, salade verte, germes",
+              "title": "Curry thaïlandais rouge (vegan)",
+              "description": "Riz basmati, chou-fleur, tofu, brocoli, oignons nouveaux, germes de soja, relish au gingembre et aux carottes",
               "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             }
           ],
           "translated_from": "de"
@@ -82,9 +88,17 @@
         "de": {
           "items": [
             {
-              "title": "Polenta-Bällchen mit Krautstiel sautierten Kräuterseitlingen & Tomaten-Sugo",
+              "title": "Weisswein-Risotto mit Pilzen, geschmortem Kürbis & Parmesanchips",
               "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
+              "tags": [
+                "vegetarian"
+              ]
+            },
+            {
+              "title": "Aargauer Braten (Schwein) mit Zwetschgen mit Spätzli, Rotkraut & Jus",
+              "description": "inkl. Salat oder Suppe",
+              "price": "CHF 25.00",
               "tags": []
             }
           ]
@@ -92,9 +106,17 @@
         "en": {
           "items": [
             {
-              "title": "Polenta balls with chard and sautéed king oyster mushrooms & tomato sauce",
+              "title": "White wine risotto with mushrooms, braised squash & Parmesan crisps",
               "description": "incl. salad or soup",
               "price": "CHF 22.00",
+              "tags": [
+                "vegetarian"
+              ]
+            },
+            {
+              "title": "Aargau roast (pork) with plums, served with Spätzle, red cabbage & gravy",
+              "description": "incl. salad or soup",
+              "price": "CHF 25.00",
               "tags": []
             }
           ],
@@ -103,9 +125,17 @@
         "fr": {
           "items": [
             {
-              "title": "Boulettes de polenta avec des pleurotes en coquille sautées aux blettes et sauce tomate",
+              "title": "Risotto au vin blanc avec des champignons, de la courge braisée et des chips de parmesan",
               "description": "avec salade ou soupe",
               "price": "CHF 22.00",
+              "tags": [
+                "vegetarian"
+              ]
+            },
+            {
+              "title": "Rôti argovien (porc) aux quetsches avec des spätzle, du chou rouge et du jus",
+              "description": "avec salade ou soupe",
+              "price": "CHF 25.00",
               "tags": []
             }
           ],
@@ -123,8 +153,8 @@
         "de": {
           "items": [
             {
-              "title": "GEMÜSE PAKORA",
-              "description": "Mittagsverpflegung~Hauptspeisen~Glocal · Soja Joghurt mit Pfefferminze, Randen-Couscous, Zucchetti",
+              "title": "CORN FRITTERS",
+              "description": "Mittagsverpflegung~Hauptspeisen~Glocal · Bohnen-Tomaten-Mole, Kabis Pickles, Frisée mit Koriander, Salsa Bianca, Maiskörner",
               "price": null,
               "tags": [
                 "vegan"
@@ -143,8 +173,8 @@
         "fr": {
           "items": [
             {
-              "title": "Randen Cous- Cous Basis",
-              "description": "Mittagsverpflegung~Hauptspeisen~Glocal · Soja Joghurt mit Pfefferminze, Port. 30g, Zuchetti sautiert, Gemüse Pakora Bianchi Art 62590",
+              "title": "Mais Tätschli Corn Fritters vegan, Port. 140g",
+              "description": "Mittagsverpflegung~Hauptspeisen~Glocal · Bohnen Tomaten Mole, Rotkabis Pickles, Frisee Koriander Mischung Dekoration, Salsa Blanca vegan, Grains de maïs grillés",
               "price": null,
               "tags": [
                 "vegan"
@@ -163,8 +193,8 @@
         "en": {
           "items": [
             {
-              "title": "VEGETABLE PAKORA",
-              "description": "Lunch~Main Dishes~Glocal · Soy yogurt with peppermint, beet couscous, zucchini",
+              "title": "CORN FRITTERS",
+              "description": "Lunch~Main Courses~Glocal · Bean and Tomato Mole, Cabbage Pickles, Frisée with Cilantro, Salsa Bianca, Corn Kernels",
               "price": null,
               "tags": [
                 "vegan"
@@ -172,7 +202,7 @@
             },
             {
               "title": "SEASONAL SALAD BAR: Tell us",
-              "description": "Lunch~Main Courses~Salads · Whatever you want on your plate!, Leafy salad, homemade salads & warm toppings",
+              "description": "Lunch~Main Courses~Salads · What you want on your plate!, Leafy salad, homemade salads & warm toppings",
               "price": null,
               "tags": [
                 "vegan"
@@ -207,8 +237,8 @@
         "de": {
           "items": [
             {
-              "title": "GEMÜSE PAKORA",
-              "description": "Mittagsverpflegung~Hauptspeisen~Veggie Bowl · Pfefferminzsauce, Randencouscous, Zuchetti",
+              "title": "CORN FRITTERS",
+              "description": "Mittagsverpflegung~Hauptspeisen~Veggie Bowl · Bohnen Tomaten Mole, Rotkabis Pickles, Frisee, Koriander, Salsa Bianca, Maiskörner",
               "price": null,
               "tags": [
                 "vegan"
@@ -219,8 +249,8 @@
         "fr": {
           "items": [
             {
-              "title": "Randen Cous- Cous Basis",
-              "description": "Mittagsverpflegung~Hauptspeisen~Veggie Bowl · Pfefferminzsauce, Randencouscous, Zuchetti",
+              "title": "Mais Tätschli Corn Fritters vegan, Port. 140g",
+              "description": "Mittagsverpflegung~Hauptspeisen~Veggie Bowl · Bohnen Tomaten Mole, Rotkabis Pickles, Frisee, Koriander, Salsa Bianca, Maiskörner",
               "price": null,
               "tags": [
                 "vegan"
@@ -231,8 +261,8 @@
         "en": {
           "items": [
             {
-              "title": "VEGETABLE PAKORA",
-              "description": "Lunch~Main Courses~Veggie Bowl · Mint Sauce, Beetroot Couscous, Zucchini",
+              "title": "CORN FRITTERS",
+              "description": "Lunch~Main Courses~Veggie Bowl · Bean and Tomato Mole, Red Cabbage Pickles, Frisée, Cilantro, Salsa Bianca, Corn Kernels",
               "price": null,
               "tags": [
                 "vegan"
@@ -340,7 +370,7 @@
               ]
             },
             {
-              "title": "Chicken and Fried Noodles",
+              "title": "Chicken Fried Noodles",
               "description": "Fried noodles, chicken, egg, vegetables, soy sauce",
               "price": "CHF 17.00",
               "tags": []
@@ -353,7 +383,7 @@
             },
             {
               "title": "Yellow Curry (Chicken)",
-              "description": "Mild curry with bell peppers, pineapple, potatoes, tomatoes, rice",
+              "description": "Mild curry with pepperoni, pineapple, potatoes, tomatoes, rice",
               "price": "CHF 21.50",
               "tags": []
             },
@@ -404,7 +434,7 @@
             },
             {
               "title": "CURRY VERT AVEC TOFU",
-              "description": "Curry épicé avec piments, ananas, pommes de terre, tomates, riz",
+              "description": "Curry épicé avec poivrons, ananas, pommes de terre, tomates, riz",
               "price": "CHF 21.50",
               "tags": [
                 "vegetarian"
@@ -544,14 +574,14 @@
         "fr": {
           "items": [
             {
-              "title": "Assiette fitness au poulet",
+              "title": "Assiette fitness avec poulet",
               "description": "Blanc de poulet grillé avec salade composée en accompagnement",
               "price": "Fr. 16.50",
               "tags": []
             },
             {
               "title": "Assiette fitness au saumon",
-              "description": "Filet de saumon poêlé accompagné d’une salade composée",
+              "description": "Filet de saumon poêlé avec salade composée en accompagnement",
               "price": "Fr. 18.00",
               "tags": []
             },
