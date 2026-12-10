@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T20:28:17+00:00",
-  "date": "2026-12-09",
-  "weekday": "wednesday",
+  "generated_at": "2026-12-10T22:18:39+00:00",
+  "date": "2026-12-10",
+  "weekday": "thursday",
   "restaurants": [
     {
       "id": "hortus",
@@ -25,8 +25,8 @@
         "de": {
           "items": [
             {
-              "title": "Rotes Thai-Curry (vegan)",
-              "description": "Basmatireis, Blumenkohl, Tofu, Broccoli, Frühlingszwiebeln, Sojasprossen, Ingwer-Karotten-Relish",
+              "title": "Green Goddess Bowl (vegan)",
+              "description": "Freekeh, Gurke, Blattgemüse, Edamame, Avocado, Broccoli, Frühlingszwiebeln, Green Goddess Tahini Dressing",
               "price": null,
               "tags": [
                 "vegan"
@@ -37,8 +37,8 @@
         "en": {
           "items": [
             {
-              "title": "Red Thai Curry (vegan)",
-              "description": "Basmati Rice, Cauliflower, Tofu, Broccoli, Spring Onions, Bean Sprouts, Ginger-Carrot Relish",
+              "title": "Green Goddess Bowl (vegan)",
+              "description": "Freekeh, Cucumber, Leafy Greens, Edamame, Avocado, Broccoli, Spring Onions, Green Goddess Tahini Dressing",
               "price": null,
               "tags": [
                 "vegan"
@@ -49,8 +49,8 @@
         "fr": {
           "items": [
             {
-              "title": "Curry thaïlandais rouge (vegan)",
-              "description": "Riz basmati, chou-fleur, tofu, brocoli, oignons nouveaux, germes de soja, relish au gingembre et aux carottes",
+              "title": "Bowl Green Goddess (vegan)",
+              "description": "Freekeh, concombre, légumes-feuilles, edamame, avocat, brocoli, oignons nouveaux, vinaigrette Green Goddess au tahini",
               "price": null,
               "tags": [
                 "vegan"
@@ -88,17 +88,9 @@
         "de": {
           "items": [
             {
-              "title": "Weisswein-Risotto mit Pilzen, geschmortem Kürbis & Parmesanchips",
+              "title": "ber Berner Rösti mit Spiegelei Bergkäse & Kräutersalat",
               "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
-              "tags": [
-                "vegetarian"
-              ]
-            },
-            {
-              "title": "Aargauer Braten (Schwein) mit Zwetschgen mit Spätzli, Rotkraut & Jus",
-              "description": "inkl. Salat oder Suppe",
-              "price": "CHF 25.00",
               "tags": []
             }
           ]
@@ -106,17 +98,9 @@
         "en": {
           "items": [
             {
-              "title": "White wine risotto with mushrooms, braised squash & Parmesan crisps",
+              "title": "Bernese rösti with fried egg, mountain cheese & herb salad",
               "description": "incl. salad or soup",
               "price": "CHF 22.00",
-              "tags": [
-                "vegetarian"
-              ]
-            },
-            {
-              "title": "Aargau roast (pork) with plums, served with Spätzle, red cabbage & gravy",
-              "description": "incl. salad or soup",
-              "price": "CHF 25.00",
               "tags": []
             }
           ],
@@ -125,17 +109,9 @@
         "fr": {
           "items": [
             {
-              "title": "Risotto au vin blanc avec des champignons, de la courge braisée et des chips de parmesan",
+              "title": "Rösti bernoise avec œuf au plat, fromage de montagne et salade d’herbes aromatiques",
               "description": "avec salade ou soupe",
               "price": "CHF 22.00",
-              "tags": [
-                "vegetarian"
-              ]
-            },
-            {
-              "title": "Rôti argovien (porc) aux quetsches avec des spätzle, du chou rouge et du jus",
-              "description": "avec salade ou soupe",
-              "price": "CHF 25.00",
               "tags": []
             }
           ],
@@ -153,8 +129,8 @@
         "de": {
           "items": [
             {
-              "title": "CORN FRITTERS",
-              "description": "Mittagsverpflegung~Hauptspeisen~Glocal · Bohnen-Tomaten-Mole, Kabis Pickles, Frisée mit Koriander, Salsa Bianca, Maiskörner",
+              "title": "PAD THAI TOFU",
+              "description": "Mittagsverpflegung~Hauptspeisen~Glocal · Reisnudeln, Erdnüsse, Limette, Koriander, Bundzwiebeln, Menüsalat",
               "price": null,
               "tags": [
                 "vegan"
@@ -173,8 +149,8 @@
         "fr": {
           "items": [
             {
-              "title": "Mais Tätschli Corn Fritters vegan, Port. 140g",
-              "description": "Mittagsverpflegung~Hauptspeisen~Glocal · Bohnen Tomaten Mole, Rotkabis Pickles, Frisee Koriander Mischung Dekoration, Salsa Blanca vegan, Grains de maïs grillés",
+              "title": "Pad Thai Tofu végétalien",
+              "description": "Mittagsverpflegung~Hauptspeisen~Glocal · Citron vert / Limette, Cacahuète pelées, grillées, Coriandre, frais, Menüsalat mit Knorr",
               "price": null,
               "tags": [
                 "vegan"
@@ -193,8 +169,8 @@
         "en": {
           "items": [
             {
-              "title": "CORN FRITTERS",
-              "description": "Lunch~Main Courses~Glocal · Bean and Tomato Mole, Cabbage Pickles, Frisée with Cilantro, Salsa Bianca, Corn Kernels",
+              "title": "PAD THAI TOFU",
+              "description": "Lunch~Main Courses~Glocal · Rice noodles, peanuts, lime, cilantro, spring onions, side salad",
               "price": null,
               "tags": [
                 "vegan"
@@ -237,8 +213,8 @@
         "de": {
           "items": [
             {
-              "title": "CORN FRITTERS",
-              "description": "Mittagsverpflegung~Hauptspeisen~Veggie Bowl · Bohnen Tomaten Mole, Rotkabis Pickles, Frisee, Koriander, Salsa Bianca, Maiskörner",
+              "title": "PAD THAI",
+              "description": "Mittagsverpflegung~Hauptspeisen~Veggie Bowl · Reisnudelgericht, Erdnüsse, Limes, Bundzwiebeln, Tofu, Menüsalat",
               "price": null,
               "tags": [
                 "vegan"
@@ -249,8 +225,8 @@
         "fr": {
           "items": [
             {
-              "title": "Mais Tätschli Corn Fritters vegan, Port. 140g",
-              "description": "Mittagsverpflegung~Hauptspeisen~Veggie Bowl · Bohnen Tomaten Mole, Rotkabis Pickles, Frisee, Koriander, Salsa Bianca, Maiskörner",
+              "title": "PAD THAÏ",
+              "description": "Mittagsverpflegung~Hauptspeisen~Veggie Bowl · Reisnudelgericht, Erdnüsse, Limes, Bundzwiebeln, Tofu, Menüsalat",
               "price": null,
               "tags": [
                 "vegan"
@@ -261,8 +237,8 @@
         "en": {
           "items": [
             {
-              "title": "CORN FRITTERS",
-              "description": "Lunch~Main Courses~Veggie Bowl · Bean and Tomato Mole, Red Cabbage Pickles, Frisée, Cilantro, Salsa Bianca, Corn Kernels",
+              "title": "PAD THAI",
+              "description": "Lunch~Main Courses~Veggie Bowl · Rice Noodle Dish, Peanuts, Limes, Spring Onions, Tofu, Side Salad",
               "price": null,
               "tags": [
                 "vegan"
@@ -376,14 +352,14 @@
               "tags": []
             },
             {
-              "title": "Pad Thai (chicken)",
+              "title": "Pad Thai (Chicken)",
               "description": "Rice noodles, egg, spring onions, cashews, bean sprouts, limes",
               "price": "CHF 21.50",
               "tags": []
             },
             {
               "title": "Yellow Curry (Chicken)",
-              "description": "Mild curry with pepperoni, pineapple, potatoes, tomatoes, rice",
+              "description": "Mild curry with bell peppers, pineapple, potatoes, tomatoes, rice",
               "price": "CHF 21.50",
               "tags": []
             },
@@ -564,7 +540,7 @@
             },
             {
               "title": "Soup of the day",
-              "description": "Varies according to offer",
+              "description": "Varies according to the offer",
               "price": "Fr. 6.00",
               "tags": []
             }
@@ -574,14 +550,14 @@
         "fr": {
           "items": [
             {
-              "title": "Assiette fitness avec poulet",
+              "title": "Assiette fitness au poulet",
               "description": "Blanc de poulet grillé avec salade composée en accompagnement",
               "price": "Fr. 16.50",
               "tags": []
             },
             {
               "title": "Assiette fitness au saumon",
-              "description": "Filet de saumon poêlé avec salade composée en accompagnement",
+              "description": "Filet de saumon poêlé avec salade composée d’accompagnement",
               "price": "Fr. 18.00",
               "tags": []
             },
