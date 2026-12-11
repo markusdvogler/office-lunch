@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T22:18:39+00:00",
-  "date": "2026-12-10",
-  "weekday": "thursday",
+  "generated_at": "2026-12-11T23:11:42+00:00",
+  "date": "2026-12-11",
+  "weekday": "friday",
   "restaurants": [
     {
       "id": "hortus",
@@ -25,36 +25,30 @@
         "de": {
           "items": [
             {
-              "title": "Green Goddess Bowl (vegan)",
-              "description": "Freekeh, Gurke, Blattgemüse, Edamame, Avocado, Broccoli, Frühlingszwiebeln, Green Goddess Tahini Dressing",
+              "title": "Älplermagronen",
+              "description": "Magronen, Kartoffeln, Béchamel, JUMI-Käse, Birnenkompott, Geröstete Zwiebeln, Kresse",
               "price": null,
-              "tags": [
-                "vegan"
-              ]
+              "tags": []
             }
           ]
         },
         "en": {
           "items": [
             {
-              "title": "Green Goddess Bowl (vegan)",
-              "description": "Freekeh, Cucumber, Leafy Greens, Edamame, Avocado, Broccoli, Spring Onions, Green Goddess Tahini Dressing",
+              "title": "Älplermagronen",
+              "description": "Macaroni, Potatoes, Béchamel Sauce, JUMI Cheese, Pear Compote, Fried Onions, Cress",
               "price": null,
-              "tags": [
-                "vegan"
-              ]
+              "tags": []
             }
           ]
         },
         "fr": {
           "items": [
             {
-              "title": "Bowl Green Goddess (vegan)",
-              "description": "Freekeh, concombre, légumes-feuilles, edamame, avocat, brocoli, oignons nouveaux, vinaigrette Green Goddess au tahini",
+              "title": "Macaronis des Alpes",
+              "description": "Macaronis, pommes de terre, béchamel, fromage JUMI, compote de poires, oignons rôtis, cresson",
               "price": null,
-              "tags": [
-                "vegan"
-              ]
+              "tags": []
             }
           ],
           "translated_from": "de"
@@ -88,7 +82,7 @@
         "de": {
           "items": [
             {
-              "title": "ber Berner Rösti mit Spiegelei Bergkäse & Kräutersalat",
+              "title": "Cremiges Schwarzwurzeln-Ragout mit Onzen Ei Bratkartoffeln & Gemüse-Chip",
               "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
               "tags": []
@@ -98,7 +92,7 @@
         "en": {
           "items": [
             {
-              "title": "Bernese rösti with fried egg, mountain cheese & herb salad",
+              "title": "Creamy salsify ragout with Onzen egg, fried potatoes & vegetable chips",
               "description": "incl. salad or soup",
               "price": "CHF 22.00",
               "tags": []
@@ -109,7 +103,7 @@
         "fr": {
           "items": [
             {
-              "title": "Rösti bernoise avec œuf au plat, fromage de montagne et salade d’herbes aromatiques",
+              "title": "Ragoût crémeux de salsifis avec œuf poché, pommes de terre sautées et chips de légumes",
               "description": "avec salade ou soupe",
               "price": "CHF 22.00",
               "tags": []
@@ -118,7 +112,7 @@
           "translated_from": "de"
         }
       },
-      "pdf_url": "https://biobistro.bsb.ch/volumes/resources/Gastronomie_Restaurants_Menueplan/Bio-Bistro/26KW-50.pdf",
+      "pdf_url": "https://biobistro.bsb.ch/volumes/resources/Gastronomie_Restaurants_Menueplan/Bio-Bistro/26KW-51.pdf",
       "error": null
     },
     {
@@ -128,14 +122,6 @@
       "menus": {
         "de": {
           "items": [
-            {
-              "title": "PAD THAI TOFU",
-              "description": "Mittagsverpflegung~Hauptspeisen~Glocal · Reisnudeln, Erdnüsse, Limette, Koriander, Bundzwiebeln, Menüsalat",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            },
             {
               "title": "SAISONALE SALATBAR: sagen Sie uns",
               "description": "Mittagsverpflegung~Hauptspeisen~Salate · was Sie auf Ihrem Teller haben möchten!, Blattsalat, hausgemachte Salate & warme Toppings",
@@ -149,14 +135,6 @@
         "fr": {
           "items": [
             {
-              "title": "Pad Thai Tofu végétalien",
-              "description": "Mittagsverpflegung~Hauptspeisen~Glocal · Citron vert / Limette, Cacahuète pelées, grillées, Coriandre, frais, Menüsalat mit Knorr",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            },
-            {
               "title": "Blattsalat Mischung Salat Bowl",
               "description": "Mittagsverpflegung~Hauptspeisen~Salate · Salade de betterave rouge, Salade de carottes, Salade de concombres, Taboulé, port. à 200g, Sauce à salade au vinaigre balsamique",
               "price": null,
@@ -169,16 +147,8 @@
         "en": {
           "items": [
             {
-              "title": "PAD THAI TOFU",
-              "description": "Lunch~Main Courses~Glocal · Rice noodles, peanuts, lime, cilantro, spring onions, side salad",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            },
-            {
               "title": "SEASONAL SALAD BAR: Tell us",
-              "description": "Lunch~Main Courses~Salads · What you want on your plate!, Leafy salad, homemade salads & warm toppings",
+              "description": "Lunch~Main Courses~Salads · What you want on your plate!, leaf salad, homemade salads & warm toppings",
               "price": null,
               "tags": [
                 "vegan"
@@ -209,47 +179,9 @@
       "id": "belo-cafe",
       "name": "Belo Café Swiss TPH",
       "url": "https://www.zfv.ch/de/essen-gehen/belo-cafe-swiss-tph",
-      "menus": {
-        "de": {
-          "items": [
-            {
-              "title": "PAD THAI",
-              "description": "Mittagsverpflegung~Hauptspeisen~Veggie Bowl · Reisnudelgericht, Erdnüsse, Limes, Bundzwiebeln, Tofu, Menüsalat",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "items": [
-            {
-              "title": "PAD THAÏ",
-              "description": "Mittagsverpflegung~Hauptspeisen~Veggie Bowl · Reisnudelgericht, Erdnüsse, Limes, Bundzwiebeln, Tofu, Menüsalat",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            }
-          ]
-        },
-        "en": {
-          "items": [
-            {
-              "title": "PAD THAI",
-              "description": "Lunch~Main Courses~Veggie Bowl · Rice Noodle Dish, Peanuts, Limes, Spring Onions, Tofu, Side Salad",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            }
-          ],
-          "translated_from": "de"
-        }
-      },
+      "menus": {},
       "pdf_url": null,
-      "error": null,
+      "error": "de: no menu items found for 2026-12-11; fr: no menu items found for 2026-12-11",
       "meta": {
         "de": {
           "cuisine": "Kantine: Veggie, Traditional, Soul Food",
@@ -550,14 +482,14 @@
         "fr": {
           "items": [
             {
-              "title": "Assiette fitness au poulet",
+              "title": "Assiette fitness avec poulet",
               "description": "Blanc de poulet grillé avec salade composée en accompagnement",
               "price": "Fr. 16.50",
               "tags": []
             },
             {
               "title": "Assiette fitness au saumon",
-              "description": "Filet de saumon poêlé avec salade composée d’accompagnement",
+              "description": "Filet de saumon poêlé avec salade composée en accompagnement",
               "price": "Fr. 18.00",
               "tags": []
             },
