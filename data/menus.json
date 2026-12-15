@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T23:11:42+00:00",
-  "date": "2026-12-11",
-  "weekday": "friday",
+  "generated_at": "2026-12-15T01:14:40+00:00",
+  "date": "2026-12-15",
+  "weekday": "tuesday",
   "restaurants": [
     {
       "id": "hortus",
@@ -25,30 +25,36 @@
         "de": {
           "items": [
             {
-              "title": "Älplermagronen",
-              "description": "Magronen, Kartoffeln, Béchamel, JUMI-Käse, Birnenkompott, Geröstete Zwiebeln, Kresse",
+              "title": "Gefüllte Süsskartoffel (vegan)",
+              "description": "Guacamole, Bohnenragout, Gerösteter Kürbis, Rote Zwiebeln, Mais, Kokosjoghurt, Limette",
               "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             }
           ]
         },
         "en": {
           "items": [
             {
-              "title": "Älplermagronen",
-              "description": "Macaroni, Potatoes, Béchamel Sauce, JUMI Cheese, Pear Compote, Fried Onions, Cress",
+              "title": "Stuffed Sweet Potato (vegan)",
+              "description": "Guacamole, Bean Ragout, Roasted Pumpkin, Red Onions, Corn, Coconut Yogurt, Lime",
               "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             }
           ]
         },
         "fr": {
           "items": [
             {
-              "title": "Macaronis des Alpes",
-              "description": "Macaronis, pommes de terre, béchamel, fromage JUMI, compote de poires, oignons rôtis, cresson",
+              "title": "Gefüllte Süsskartoffel (vegan)",
+              "description": "Guacamole, Bohnenragout, Gerösteter Kürbis, Rote Zwiebeln, Mais, Kokosjoghurt, Limette",
               "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             }
           ],
           "translated_from": "de"
@@ -82,7 +88,7 @@
         "de": {
           "items": [
             {
-              "title": "Cremiges Schwarzwurzeln-Ragout mit Onzen Ei Bratkartoffeln & Gemüse-Chip",
+              "title": "Süsskartoffel-Curry mit Basmati-Reis Erdnüsse & Krautstiel",
               "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
               "tags": []
@@ -92,8 +98,8 @@
         "en": {
           "items": [
             {
-              "title": "Creamy salsify ragout with Onzen egg, fried potatoes & vegetable chips",
-              "description": "incl. salad or soup",
+              "title": "Süsskartoffel-Curry mit Basmati-Reis Erdnüsse & Krautstiel",
+              "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
               "tags": []
             }
@@ -103,8 +109,8 @@
         "fr": {
           "items": [
             {
-              "title": "Ragoût crémeux de salsifis avec œuf poché, pommes de terre sautées et chips de légumes",
-              "description": "avec salade ou soupe",
+              "title": "Süsskartoffel-Curry mit Basmati-Reis Erdnüsse & Krautstiel",
+              "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
               "tags": []
             }
@@ -124,7 +130,7 @@
           "items": [
             {
               "title": "SAISONALE SALATBAR: sagen Sie uns",
-              "description": "Mittagsverpflegung~Hauptspeisen~Salate · was Sie auf Ihrem Teller haben möchten!, Blattsalat, hausgemachte Salate & warme Toppings",
+              "description": "Mittagsverpflegung~Hauptspeisen~Salate · was Sie auf Ihrem Teller haben möchten!, Blattsalat, hausgemachte Salate und warme Toppings",
               "price": null,
               "tags": [
                 "vegan"
@@ -136,7 +142,7 @@
           "items": [
             {
               "title": "Blattsalat Mischung Salat Bowl",
-              "description": "Mittagsverpflegung~Hauptspeisen~Salate · Salade de betterave rouge, Salade de carottes, Salade de concombres, Taboulé, port. à 200g, Sauce à salade au vinaigre balsamique",
+              "description": "Mittagsverpflegung~Hauptspeisen~Salate · Salade de carottes à l’orange, Taboulé, port. à 200g, Salade de concombre à l’aneth, Salade de betterave rouge, Sauce à salade au vinaigre balsamique",
               "price": null,
               "tags": [
                 "vegan"
@@ -147,8 +153,8 @@
         "en": {
           "items": [
             {
-              "title": "SEASONAL SALAD BAR: Tell us",
-              "description": "Lunch~Main Courses~Salads · What you want on your plate!, leaf salad, homemade salads & warm toppings",
+              "title": "SAISONALE SALATBAR: sagen Sie uns",
+              "description": "Mittagsverpflegung~Hauptspeisen~Salate · was Sie auf Ihrem Teller haben möchten!, Blattsalat, hausgemachte Salate und warme Toppings",
               "price": null,
               "tags": [
                 "vegan"
@@ -181,7 +187,7 @@
       "url": "https://www.zfv.ch/de/essen-gehen/belo-cafe-swiss-tph",
       "menus": {},
       "pdf_url": null,
-      "error": "de: no menu items found for 2026-12-11; fr: no menu items found for 2026-12-11",
+      "error": "de: no menu items found for 2026-12-15; fr: no menu items found for 2026-12-15",
       "meta": {
         "de": {
           "cuisine": "Kantine: Veggie, Traditional, Soul Food",
@@ -265,13 +271,13 @@
           "items": [
             {
               "title": "Chicken Fried Rice",
-              "description": "Fried rice, chicken, egg, fresh vegetables, soy sauce",
+              "description": "Gebratener Reis, Poulet, Ei, frisches Gemüse, Sojasauce",
               "price": "CHF 15.00",
               "tags": []
             },
             {
               "title": "Vegetable Fried Rice",
-              "description": "Fried rice, egg, black mushrooms, fresh vegetables",
+              "description": "Gebratener Reis, Ei, schwarze Pilze, frisches Gemüse",
               "price": "CHF 14.00",
               "tags": [
                 "vegetarian"
@@ -279,25 +285,25 @@
             },
             {
               "title": "Chicken Fried Noodles",
-              "description": "Fried noodles, chicken, egg, vegetables, soy sauce",
+              "description": "Gebratene Nudeln, Poulet, Ei, Gemüse, Sojasauce",
               "price": "CHF 17.00",
               "tags": []
             },
             {
-              "title": "Pad Thai (Chicken)",
-              "description": "Rice noodles, egg, spring onions, cashews, bean sprouts, limes",
+              "title": "Phad Thai (Poulet)",
+              "description": "Reisnudeln, Ei, Frühlingszwiebeln, Cashewnüsse, Sojasprossen, Limetten",
               "price": "CHF 21.50",
               "tags": []
             },
             {
-              "title": "Yellow Curry (Chicken)",
-              "description": "Mild curry with bell peppers, pineapple, potatoes, tomatoes, rice",
+              "title": "Yellow Curry (Poulet)",
+              "description": "Mildes Curry mit Peperoni, Ananas, Kartoffeln, Tomaten, Reis",
               "price": "CHF 21.50",
               "tags": []
             },
             {
               "title": "Green Curry (Tofu)",
-              "description": "Spicy curry with pepperoni, pineapple, potatoes, tomatoes, rice",
+              "description": "Scharfes Curry mit Peperoni, Ananas, Kartoffeln, Tomaten, Reis",
               "price": "CHF 21.50",
               "tags": [
                 "vegetarian"
@@ -309,40 +315,40 @@
         "fr": {
           "items": [
             {
-              "title": "Riz frit au poulet",
-              "description": "Riz frit, poulet, œuf, légumes frais, sauce soja",
+              "title": "Chicken Fried Rice",
+              "description": "Gebratener Reis, Poulet, Ei, frisches Gemüse, Sojasauce",
               "price": "CHF 15.00",
               "tags": []
             },
             {
-              "title": "Riz frit aux légumes",
-              "description": "Riz frit, œuf, champignons noirs, légumes frais",
+              "title": "Vegetable Fried Rice",
+              "description": "Gebratener Reis, Ei, schwarze Pilze, frisches Gemüse",
               "price": "CHF 14.00",
               "tags": [
                 "vegetarian"
               ]
             },
             {
-              "title": "Nouilles frites au poulet",
-              "description": "Nouilles sautées, poulet, œuf, légumes, sauce soja",
+              "title": "Chicken Fried Noodles",
+              "description": "Gebratene Nudeln, Poulet, Ei, Gemüse, Sojasauce",
               "price": "CHF 17.00",
               "tags": []
             },
             {
-              "title": "Pad thaï (poulet)",
-              "description": "Nouilles de riz, œuf, oignons nouveaux, noix de cajou, germes de soja, citrons verts",
+              "title": "Phad Thai (Poulet)",
+              "description": "Reisnudeln, Ei, Frühlingszwiebeln, Cashewnüsse, Sojasprossen, Limetten",
               "price": "CHF 21.50",
               "tags": []
             },
             {
-              "title": "Curry jaune (poulet)",
-              "description": "Curry doux avec poivrons, ananas, pommes de terre, tomates, riz",
+              "title": "Yellow Curry (Poulet)",
+              "description": "Mildes Curry mit Peperoni, Ananas, Kartoffeln, Tomaten, Reis",
               "price": "CHF 21.50",
               "tags": []
             },
             {
-              "title": "CURRY VERT AVEC TOFU",
-              "description": "Curry épicé avec poivrons, ananas, pommes de terre, tomates, riz",
+              "title": "Green Curry (Tofu)",
+              "description": "Scharfes Curry mit Peperoni, Ananas, Kartoffeln, Tomaten, Reis",
               "price": "CHF 21.50",
               "tags": [
                 "vegetarian"
@@ -431,48 +437,48 @@
         "en": {
           "items": [
             {
-              "title": "Fitness plate with chicken",
-              "description": "Grilled chicken breast with a colorful side salad",
+              "title": "Fitnessteller mit Poulet",
+              "description": "Pouletbrust vom Grill mit buntem Beilagen-Salat",
               "price": "Fr. 16.50",
               "tags": []
             },
             {
-              "title": "Fitness plate with salmon",
-              "description": "Pan-fried salmon fillet with a colorful side salad",
+              "title": "Fitnessteller mit Lachs",
+              "description": "Lachsfilet gebraten mit buntem Beilagen-Salat",
               "price": "Fr. 18.00",
               "tags": []
             },
             {
-              "title": "<g id=\"pt466\">&lt;45&gt; </g><g id=\"pt467\">Classic Burger</g>",
-              "description": "Beef burger with tomato, cucumber, onion and lettuce or fries",
+              "title": "Classic Burger",
+              "description": "Rindsburger mit Tomate, Gurke, Zwiebeln und Salat oder Pommes",
               "price": "Fr. 18.00",
               "tags": []
             },
             {
-              "title": "Vegi burger",
-              "description": "with cucumber, onions, tomato and lettuce or fries",
+              "title": "Vegi-Burger",
+              "description": "mit Gurke, Zwiebeln, Tomate und Salat oder Pommes",
               "price": "Fr. 20.00",
               "tags": [
                 "vegetarian"
               ]
             },
             {
-              "title": "Homemade quiche",
-              "description": "with mixed salad",
+              "title": "Hausgemachte Quiche",
+              "description": "mit gemischtem Salat",
               "price": "Fr. 14.50",
               "tags": [
                 "vegetarian"
               ]
             },
             {
-              "title": "Chicken schnitzel sandwich Provençale",
-              "description": "with mixed salad or fries",
+              "title": "Poulet-Schnitzelbrot Provençale",
+              "description": "mit gemischtem Salat oder Pommes",
               "price": "Fr. 13.50",
               "tags": []
             },
             {
-              "title": "Soup of the day",
-              "description": "Varies according to the offer",
+              "title": "Tagessuppe",
+              "description": "wechselnd nach Angebot",
               "price": "Fr. 6.00",
               "tags": []
             }
@@ -482,48 +488,48 @@
         "fr": {
           "items": [
             {
-              "title": "Assiette fitness avec poulet",
-              "description": "Blanc de poulet grillé avec salade composée en accompagnement",
+              "title": "Fitnessteller mit Poulet",
+              "description": "Pouletbrust vom Grill mit buntem Beilagen-Salat",
               "price": "Fr. 16.50",
               "tags": []
             },
             {
-              "title": "Assiette fitness au saumon",
-              "description": "Filet de saumon poêlé avec salade composée en accompagnement",
+              "title": "Fitnessteller mit Lachs",
+              "description": "Lachsfilet gebraten mit buntem Beilagen-Salat",
               "price": "Fr. 18.00",
               "tags": []
             },
             {
-              "title": "Burger classique",
-              "description": "Burger de bœuf avec tomate, concombre, oignons et salade ou frites",
+              "title": "Classic Burger",
+              "description": "Rindsburger mit Tomate, Gurke, Zwiebeln und Salat oder Pommes",
               "price": "Fr. 18.00",
               "tags": []
             },
             {
-              "title": "Burger végétarien",
-              "description": "avec concombre, oignons, tomate et salade ou frites",
+              "title": "Vegi-Burger",
+              "description": "mit Gurke, Zwiebeln, Tomate und Salat oder Pommes",
               "price": "Fr. 20.00",
               "tags": [
                 "vegetarian"
               ]
             },
             {
-              "title": "Quiche maison",
-              "description": "avec salade composée",
+              "title": "Hausgemachte Quiche",
+              "description": "mit gemischtem Salat",
               "price": "Fr. 14.50",
               "tags": [
                 "vegetarian"
               ]
             },
             {
-              "title": "Pain à l’escalope de poulet à la provençale",
-              "description": "avec salade composée ou frites",
+              "title": "Poulet-Schnitzelbrot Provençale",
+              "description": "mit gemischtem Salat oder Pommes",
               "price": "Fr. 13.50",
               "tags": []
             },
             {
-              "title": "Soupe du jour",
-              "description": "variable selon l’offre",
+              "title": "Tagessuppe",
+              "description": "wechselnd nach Angebot",
               "price": "Fr. 6.00",
               "tags": []
             }
