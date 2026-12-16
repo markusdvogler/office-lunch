@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:09:40+00:00",
+  "generated_at": "2026-12-16T16:58:51+00:00",
   "date": "2026-12-16",
   "weekday": "wednesday",
   "restaurants": [
@@ -46,7 +46,7 @@
           "items": [
             {
               "title": "Palak Paneer",
-              "description": "Fromage paneer, riz basmati, yaourt, coriandre, jeunes épinards marinés, salade de chou rouge",
+              "description": "Fromage paneer, riz basmati, yaourt, coriandre, jeunes pousses d’épinards marinées, salade de chou rouge",
               "price": null,
               "tags": []
             }
@@ -108,7 +108,7 @@
               ]
             },
             {
-              "title": "Honey-glazed pork shoulder with boiled potatoes, winter spinach, and remoulade sauce",
+              "title": "Honey-glazed pork cutlet with boiled potatoes, winter spinach, and remoulade sauce",
               "description": "incl. salad or soup",
               "price": "CHF 25.00",
               "tags": []
@@ -119,7 +119,7 @@
         "fr": {
           "items": [
             {
-              "title": "Légumes-racines rôtis avec pommes de terre bouillies, épinards d’hiver et sauce rémoulade",
+              "title": "Légumes-racines rôtis avec pommes de terre nature, épinards d’hiver et sauce tartare",
               "description": "avec salade ou soupe",
               "price": "CHF 22.00",
               "tags": [
@@ -127,7 +127,7 @@
               ]
             },
             {
-              "title": "Émincé de porc au miel avec pommes de terre à l’eau, épinards d’hiver et sauce rémoulade",
+              "title": "Émincé de porc au miel avec pommes de terre bouillies, épinards d’hiver et sauce rémoulade",
               "description": "avec salade ou soupe",
               "price": "CHF 25.00",
               "tags": []
@@ -308,7 +308,7 @@
               "tags": []
             },
             {
-              "title": "Pad Thai (chicken)",
+              "title": "Pad Thai (Chicken)",
               "description": "Rice noodles, egg, spring onions, cashews, bean sprouts, limes",
               "price": "CHF 21.50",
               "tags": []
@@ -360,13 +360,13 @@
             },
             {
               "title": "Curry jaune (poulet)",
-              "description": "Curry doux avec poivrons, ananas, pommes de terre, tomates, riz",
+              "description": "Curry doux aux poivrons, ananas, pommes de terre, tomates, riz",
               "price": "CHF 21.50",
               "tags": []
             },
             {
               "title": "CURRY VERT AVEC TOFU",
-              "description": "Curry épicé avec piments, ananas, pommes de terre, tomates, riz",
+              "description": "Curry épicé avec poivrons, ananas, pommes de terre, tomates, riz",
               "price": "CHF 21.50",
               "tags": [
                 "vegetarian"
@@ -506,14 +506,14 @@
         "fr": {
           "items": [
             {
-              "title": "Assiette fitness au poulet",
+              "title": "Assiette fitness avec poulet",
               "description": "Blanc de poulet grillé avec salade composée en accompagnement",
               "price": "Fr. 16.50",
               "tags": []
             },
             {
               "title": "Assiette fitness au saumon",
-              "description": "Filet de saumon poêlé avec salade d’accompagnement colorée",
+              "description": "Filet de saumon poêlé avec salade composée en accompagnement",
               "price": "Fr. 18.00",
               "tags": []
             },
