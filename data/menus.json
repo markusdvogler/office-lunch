@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T16:58:51+00:00",
-  "date": "2026-12-16",
-  "weekday": "wednesday",
+  "generated_at": "2026-12-17T12:46:12+00:00",
+  "date": "2026-12-17",
+  "weekday": "thursday",
   "restaurants": [
     {
       "id": "hortus",
@@ -25,8 +25,8 @@
         "de": {
           "items": [
             {
-              "title": "Palak Paneer",
-              "description": "Paneer-Käse, Basmatireis, Joghurt, Koriander, Marinierter Babyspinat, Roter Coleslaw",
+              "title": "Harissa-Kichererbsen",
+              "description": "Tomaten, Knoblauch, Whipped Feta, Granatapfelkerne, Pink Couscous, Petersilie, Olivenöl",
               "price": null,
               "tags": []
             }
@@ -35,8 +35,8 @@
         "en": {
           "items": [
             {
-              "title": "Palak Paneer",
-              "description": "Paneer Cheese, Basmati Rice, Yogurt, Coriander, Marinated Baby Spinach, Red Coleslaw",
+              "title": "Harissa Chickpeas",
+              "description": "Tomatoes, Garlic, Whipped Feta, Pomegranate Seeds, Pink Couscous, Parsley, Olive Oil",
               "price": null,
               "tags": []
             }
@@ -45,8 +45,8 @@
         "fr": {
           "items": [
             {
-              "title": "Palak Paneer",
-              "description": "Fromage paneer, riz basmati, yaourt, coriandre, jeunes pousses d’épinards marinées, salade de chou rouge",
+              "title": "Pois chiches à la harissa",
+              "description": "Tomates, ail, feta fouettée, graines de grenade, couscous rose, persil, huile d'olive",
               "price": null,
               "tags": []
             }
@@ -82,17 +82,9 @@
         "de": {
           "items": [
             {
-              "title": "Geröstetes Wurzelgemüse mit Salzkartoffeln Winterspinat & Sauce Remoulade",
+              "title": "ber Maiskörner-Galetten mit Lauch Birnen-Salsa & Federkohl",
               "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
-              "tags": [
-                "vegetarian"
-              ]
-            },
-            {
-              "title": "Honig-Schüfeli vom Schwein mit Salzkartoffeln Winterspinat & Sauce Remoulade",
-              "description": "inkl. Salat oder Suppe",
-              "price": "CHF 25.00",
               "tags": []
             }
           ]
@@ -100,17 +92,9 @@
         "en": {
           "items": [
             {
-              "title": "Roasted root vegetables with boiled potatoes, winter spinach, and remoulade sauce",
+              "title": "Cornmeal galettes with leek, pear salsa & kale",
               "description": "incl. salad or soup",
               "price": "CHF 22.00",
-              "tags": [
-                "vegetarian"
-              ]
-            },
-            {
-              "title": "Honey-glazed pork cutlet with boiled potatoes, winter spinach, and remoulade sauce",
-              "description": "incl. salad or soup",
-              "price": "CHF 25.00",
               "tags": []
             }
           ],
@@ -119,17 +103,9 @@
         "fr": {
           "items": [
             {
-              "title": "Légumes-racines rôtis avec pommes de terre nature, épinards d’hiver et sauce tartare",
+              "title": "Galettes de grains de maïs avec poireaux, salsa aux poires et chou kale",
               "description": "avec salade ou soupe",
               "price": "CHF 22.00",
-              "tags": [
-                "vegetarian"
-              ]
-            },
-            {
-              "title": "Émincé de porc au miel avec pommes de terre bouillies, épinards d’hiver et sauce rémoulade",
-              "description": "avec salade ou soupe",
-              "price": "CHF 25.00",
               "tags": []
             }
           ],
@@ -147,6 +123,14 @@
         "de": {
           "items": [
             {
+              "title": "BAMI GORENG",
+              "description": "Mittagsverpflegung~Hauptspeisen~Glocal · Nudeln, Gemüse, Curry, Sprossen, Menüsalat",
+              "price": null,
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
               "title": "SAISONALE SALATBAR: sagen Sie uns",
               "description": "Mittagsverpflegung~Hauptspeisen~Salate · was Sie auf Ihrem Teller haben möchten!, Blattsalat, hausgemachte Salate und warme Toppings",
               "price": null,
@@ -158,6 +142,14 @@
         },
         "fr": {
           "items": [
+            {
+              "title": "Bami Goreng ohne Okara , Port. 370g",
+              "description": "Mittagsverpflegung~Hauptspeisen~Glocal · Gemüsenudelnpfanne, Curry & Sprossen, Menüsalat mit Knorr",
+              "price": null,
+              "tags": [
+                "vegan"
+              ]
+            },
             {
               "title": "Blattsalat Mischung Salat Bowl",
               "description": "Mittagsverpflegung~Hauptspeisen~Salate · Salade de carottes à l’orange, Taboulé, port. à 200g, Salade de concombre à l’aneth, Salade de betterave rouge, Sauce à salade au vinaigre balsamique",
@@ -171,8 +163,16 @@
         "en": {
           "items": [
             {
+              "title": "BAMI GORENG",
+              "description": "Lunch~Main Courses~Glocal · Pasta, Vegetables, Curry, Sprouts, Side Salad",
+              "price": null,
+              "tags": [
+                "vegan"
+              ]
+            },
+            {
               "title": "SEASONAL SALAD BAR: Tell us",
-              "description": "Lunch~Main Courses~Salads · Whatever you want on your plate!, Leafy salad, homemade salads and warm toppings",
+              "description": "Lunch~Main Courses~Salads · Whatever you want on your plate!, leaf salad, homemade salads and warm toppings",
               "price": null,
               "tags": [
                 "vegan"
@@ -203,9 +203,47 @@
       "id": "belo-cafe",
       "name": "Belo Café Swiss TPH",
       "url": "https://www.zfv.ch/de/essen-gehen/belo-cafe-swiss-tph",
-      "menus": {},
+      "menus": {
+        "de": {
+          "items": [
+            {
+              "title": "BAMI GORENG",
+              "description": "Mittagsverpflegung~Hauptspeisen~Veggie Bowl · Gemüsenudelnpfanne, Curry & Sprossen, Menüsalat",
+              "price": null,
+              "tags": [
+                "vegan"
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "items": [
+            {
+              "title": "Bami Goreng Okara, Port. 370g",
+              "description": "Mittagsverpflegung~Hauptspeisen~Veggie Bowl · Gemüsenudelnpfanne, Curry & Sprossen, Menüsalat",
+              "price": null,
+              "tags": [
+                "vegan"
+              ]
+            }
+          ]
+        },
+        "en": {
+          "items": [
+            {
+              "title": "BAMI GORENG",
+              "description": "Lunch~Main Courses~Veggie Bowl · Stir-fried Vegetable Noodles, Curry & Sprouts, Side Salad",
+              "price": null,
+              "tags": [
+                "vegan"
+              ]
+            }
+          ],
+          "translated_from": "de"
+        }
+      },
       "pdf_url": null,
-      "error": "de: no menu items found for 2026-12-16; fr: no menu items found for 2026-12-16",
+      "error": null,
       "meta": {
         "de": {
           "cuisine": "Kantine: Veggie, Traditional, Soul Food",
@@ -360,13 +398,13 @@
             },
             {
               "title": "Curry jaune (poulet)",
-              "description": "Curry doux aux poivrons, ananas, pommes de terre, tomates, riz",
+              "description": "Curry doux avec poivrons, ananas, pommes de terre, tomates, riz",
               "price": "CHF 21.50",
               "tags": []
             },
             {
               "title": "CURRY VERT AVEC TOFU",
-              "description": "Curry épicé avec poivrons, ananas, pommes de terre, tomates, riz",
+              "description": "Curry épicé avec piments, ananas, pommes de terre, tomates, riz",
               "price": "CHF 21.50",
               "tags": [
                 "vegetarian"
@@ -496,7 +534,7 @@
             },
             {
               "title": "Soup of the day",
-              "description": "Varies according to the offer",
+              "description": "Varies according to offer",
               "price": "Fr. 6.00",
               "tags": []
             }
@@ -506,7 +544,7 @@
         "fr": {
           "items": [
             {
-              "title": "Assiette fitness avec poulet",
+              "title": "Assiette fitness au poulet",
               "description": "Blanc de poulet grillé avec salade composée en accompagnement",
               "price": "Fr. 16.50",
               "tags": []
