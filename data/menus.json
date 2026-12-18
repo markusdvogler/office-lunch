@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T12:46:12+00:00",
-  "date": "2026-12-17",
-  "weekday": "thursday",
+  "generated_at": "2026-12-18T12:24:14+00:00",
+  "date": "2026-12-18",
+  "weekday": "friday",
   "restaurants": [
     {
       "id": "hortus",
@@ -25,30 +25,36 @@
         "de": {
           "items": [
             {
-              "title": "Harissa-Kichererbsen",
-              "description": "Tomaten, Knoblauch, Whipped Feta, Granatapfelkerne, Pink Couscous, Petersilie, Olivenöl",
+              "title": "Daal (vegan)",
+              "description": "Rote Linsen, Gelbe Erbsen, Gerösteter Blumenkohl, Marinierter Rotkabis, Kokosjoghurt, Kokoschips",
               "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             }
           ]
         },
         "en": {
           "items": [
             {
-              "title": "Harissa Chickpeas",
-              "description": "Tomatoes, Garlic, Whipped Feta, Pomegranate Seeds, Pink Couscous, Parsley, Olive Oil",
+              "title": "Daal (vegan)",
+              "description": "Red Lentils, Yellow Peas, Roasted Cauliflower, Marinated Red Cabbage, Coconut Yogurt, Coconut Chips",
               "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             }
           ]
         },
         "fr": {
           "items": [
             {
-              "title": "Pois chiches à la harissa",
-              "description": "Tomates, ail, feta fouettée, graines de grenade, couscous rose, persil, huile d'olive",
+              "title": "Dahl (végétalien)",
+              "description": "Lentilles corail, pois jaunes, chou-fleur rôti, chou rouge mariné, yaourt à la noix de coco, chips de noix de coco",
               "price": null,
-              "tags": []
+              "tags": [
+                "vegan"
+              ]
             }
           ],
           "translated_from": "de"
@@ -82,7 +88,7 @@
         "de": {
           "items": [
             {
-              "title": "ber Maiskörner-Galetten mit Lauch Birnen-Salsa & Federkohl",
+              "title": "Cremiges Schwarzwurzeln-Ragout mit Onzen Ei Bratkartoffeln & Gemüse-Chip",
               "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
               "tags": []
@@ -92,7 +98,7 @@
         "en": {
           "items": [
             {
-              "title": "Cornmeal galettes with leek, pear salsa & kale",
+              "title": "Creamy black salsify ragout with onsen egg, fried potatoes & vegetable chips",
               "description": "incl. salad or soup",
               "price": "CHF 22.00",
               "tags": []
@@ -103,7 +109,7 @@
         "fr": {
           "items": [
             {
-              "title": "Galettes de grains de maïs avec poireaux, salsa aux poires et chou kale",
+              "title": "Ragoût crémeux de salsifis avec œuf poché, pommes de terre sautées et chips de légumes",
               "description": "avec salade ou soupe",
               "price": "CHF 22.00",
               "tags": []
@@ -123,14 +129,6 @@
         "de": {
           "items": [
             {
-              "title": "BAMI GORENG",
-              "description": "Mittagsverpflegung~Hauptspeisen~Glocal · Nudeln, Gemüse, Curry, Sprossen, Menüsalat",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            },
-            {
               "title": "SAISONALE SALATBAR: sagen Sie uns",
               "description": "Mittagsverpflegung~Hauptspeisen~Salate · was Sie auf Ihrem Teller haben möchten!, Blattsalat, hausgemachte Salate und warme Toppings",
               "price": null,
@@ -143,14 +141,6 @@
         "fr": {
           "items": [
             {
-              "title": "Bami Goreng ohne Okara , Port. 370g",
-              "description": "Mittagsverpflegung~Hauptspeisen~Glocal · Gemüsenudelnpfanne, Curry & Sprossen, Menüsalat mit Knorr",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            },
-            {
               "title": "Blattsalat Mischung Salat Bowl",
               "description": "Mittagsverpflegung~Hauptspeisen~Salate · Salade de carottes à l’orange, Taboulé, port. à 200g, Salade de concombre à l’aneth, Salade de betterave rouge, Sauce à salade au vinaigre balsamique",
               "price": null,
@@ -162,14 +152,6 @@
         },
         "en": {
           "items": [
-            {
-              "title": "BAMI GORENG",
-              "description": "Lunch~Main Courses~Glocal · Pasta, Vegetables, Curry, Sprouts, Side Salad",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            },
             {
               "title": "SEASONAL SALAD BAR: Tell us",
               "description": "Lunch~Main Courses~Salads · Whatever you want on your plate!, leaf salad, homemade salads and warm toppings",
@@ -203,47 +185,9 @@
       "id": "belo-cafe",
       "name": "Belo Café Swiss TPH",
       "url": "https://www.zfv.ch/de/essen-gehen/belo-cafe-swiss-tph",
-      "menus": {
-        "de": {
-          "items": [
-            {
-              "title": "BAMI GORENG",
-              "description": "Mittagsverpflegung~Hauptspeisen~Veggie Bowl · Gemüsenudelnpfanne, Curry & Sprossen, Menüsalat",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "items": [
-            {
-              "title": "Bami Goreng Okara, Port. 370g",
-              "description": "Mittagsverpflegung~Hauptspeisen~Veggie Bowl · Gemüsenudelnpfanne, Curry & Sprossen, Menüsalat",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            }
-          ]
-        },
-        "en": {
-          "items": [
-            {
-              "title": "BAMI GORENG",
-              "description": "Lunch~Main Courses~Veggie Bowl · Stir-fried Vegetable Noodles, Curry & Sprouts, Side Salad",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            }
-          ],
-          "translated_from": "de"
-        }
-      },
+      "menus": {},
       "pdf_url": null,
-      "error": null,
+      "error": "de: no menu items found for 2026-12-18; fr: no menu items found for 2026-12-18",
       "meta": {
         "de": {
           "cuisine": "Kantine: Veggie, Traditional, Soul Food",
@@ -544,14 +488,14 @@
         "fr": {
           "items": [
             {
-              "title": "Assiette fitness au poulet",
+              "title": "Assiette fitness avec poulet",
               "description": "Blanc de poulet grillé avec salade composée en accompagnement",
               "price": "Fr. 16.50",
               "tags": []
             },
             {
               "title": "Assiette fitness au saumon",
-              "description": "Filet de saumon poêlé avec salade composée en accompagnement",
+              "description": "Filet de saumon poêlé avec salade d’accompagnement colorée",
               "price": "Fr. 18.00",
               "tags": []
             },
