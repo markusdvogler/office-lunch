@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T12:24:14+00:00",
-  "date": "2026-12-18",
-  "weekday": "friday",
+  "generated_at": "2026-12-21T14:48:07+00:00",
+  "date": "2026-12-21",
+  "weekday": "monday",
   "restaurants": [
     {
       "id": "hortus",
@@ -21,47 +21,9 @@
           "hours": "Lu–Ve 11:30–14:00"
         }
       },
-      "menus": {
-        "de": {
-          "items": [
-            {
-              "title": "Daal (vegan)",
-              "description": "Rote Linsen, Gelbe Erbsen, Gerösteter Blumenkohl, Marinierter Rotkabis, Kokosjoghurt, Kokoschips",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            }
-          ]
-        },
-        "en": {
-          "items": [
-            {
-              "title": "Daal (vegan)",
-              "description": "Red Lentils, Yellow Peas, Roasted Cauliflower, Marinated Red Cabbage, Coconut Yogurt, Coconut Chips",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "items": [
-            {
-              "title": "Dahl (végétalien)",
-              "description": "Lentilles corail, pois jaunes, chou-fleur rôti, chou rouge mariné, yaourt à la noix de coco, chips de noix de coco",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            }
-          ],
-          "translated_from": "de"
-        }
-      },
+      "menus": {},
       "pdf_url": null,
-      "error": null
+      "error": "de: today's dish not found in HTML; en: today's dish not found in HTML"
     },
     {
       "id": "biobistro",
@@ -88,7 +50,7 @@
         "de": {
           "items": [
             {
-              "title": "Cremiges Schwarzwurzeln-Ragout mit Onzen Ei Bratkartoffeln & Gemüse-Chip",
+              "title": "Tagliatelle mit Schwarzwurzel-Ragout Gemüse-Chip & Parmesan",
               "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
               "tags": []
@@ -98,7 +60,7 @@
         "en": {
           "items": [
             {
-              "title": "Creamy black salsify ragout with onsen egg, fried potatoes & vegetable chips",
+              "title": "Tagliatelle with salsify ragout, vegetable chips & Parmesan",
               "description": "incl. salad or soup",
               "price": "CHF 22.00",
               "tags": []
@@ -109,7 +71,7 @@
         "fr": {
           "items": [
             {
-              "title": "Ragoût crémeux de salsifis avec œuf poché, pommes de terre sautées et chips de légumes",
+              "title": "Tagliatelles avec ragoût de salsifis, chips de légumes et parmesan",
               "description": "avec salade ou soupe",
               "price": "CHF 22.00",
               "tags": []
@@ -118,54 +80,16 @@
           "translated_from": "de"
         }
       },
-      "pdf_url": "https://biobistro.bsb.ch/volumes/resources/Gastronomie_Restaurants_Menueplan/Bio-Bistro/26KW-51.pdf",
+      "pdf_url": "https://biobistro.bsb.ch/volumes/resources/Gastronomie_Restaurants_Menueplan/Bio-Bistro/26KW-52.pdf",
       "error": null
     },
     {
       "id": "yaye",
       "name": "YAYE",
       "url": "https://www.zfv.ch/de/essen-gehen/yaye",
-      "menus": {
-        "de": {
-          "items": [
-            {
-              "title": "SAISONALE SALATBAR: sagen Sie uns",
-              "description": "Mittagsverpflegung~Hauptspeisen~Salate · was Sie auf Ihrem Teller haben möchten!, Blattsalat, hausgemachte Salate und warme Toppings",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "items": [
-            {
-              "title": "Blattsalat Mischung Salat Bowl",
-              "description": "Mittagsverpflegung~Hauptspeisen~Salate · Salade de carottes à l’orange, Taboulé, port. à 200g, Salade de concombre à l’aneth, Salade de betterave rouge, Sauce à salade au vinaigre balsamique",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            }
-          ]
-        },
-        "en": {
-          "items": [
-            {
-              "title": "SEASONAL SALAD BAR: Tell us",
-              "description": "Lunch~Main Courses~Salads · Whatever you want on your plate!, leaf salad, homemade salads and warm toppings",
-              "price": null,
-              "tags": [
-                "vegan"
-              ]
-            }
-          ],
-          "translated_from": "de"
-        }
-      },
+      "menus": {},
       "pdf_url": null,
-      "error": null,
+      "error": "de: no menu items found for 2026-12-21; fr: no menu items found for 2026-12-21",
       "meta": {
         "de": {
           "cuisine": "Kantine: Glocal, Traditional, Salate",
@@ -187,7 +111,7 @@
       "url": "https://www.zfv.ch/de/essen-gehen/belo-cafe-swiss-tph",
       "menus": {},
       "pdf_url": null,
-      "error": "de: no menu items found for 2026-12-18; fr: no menu items found for 2026-12-18",
+      "error": "de: no menu items found for 2026-12-21; fr: no menu items found for 2026-12-21",
       "meta": {
         "de": {
           "cuisine": "Kantine: Veggie, Traditional, Soul Food",
@@ -348,7 +272,7 @@
             },
             {
               "title": "CURRY VERT AVEC TOFU",
-              "description": "Curry épicé avec piments, ananas, pommes de terre, tomates, riz",
+              "description": "Curry épicé avec poivrons, ananas, pommes de terre, tomates, riz",
               "price": "CHF 21.50",
               "tags": [
                 "vegetarian"
@@ -488,7 +412,7 @@
         "fr": {
           "items": [
             {
-              "title": "Assiette fitness avec poulet",
+              "title": "Assiette fitness au poulet",
               "description": "Blanc de poulet grillé avec salade composée en accompagnement",
               "price": "Fr. 16.50",
               "tags": []
