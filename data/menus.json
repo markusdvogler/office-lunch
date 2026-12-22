@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T14:48:07+00:00",
-  "date": "2026-12-21",
-  "weekday": "monday",
+  "generated_at": "2026-12-22T13:48:16+00:00",
+  "date": "2026-12-22",
+  "weekday": "tuesday",
   "restaurants": [
     {
       "id": "hortus",
@@ -50,7 +50,7 @@
         "de": {
           "items": [
             {
-              "title": "Tagliatelle mit Schwarzwurzel-Ragout Gemüse-Chip & Parmesan",
+              "title": "Risotto surprise",
               "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
               "tags": []
@@ -60,7 +60,7 @@
         "en": {
           "items": [
             {
-              "title": "Tagliatelle with salsify ragout, vegetable chips & Parmesan",
+              "title": "Risotto surprise",
               "description": "incl. salad or soup",
               "price": "CHF 22.00",
               "tags": []
@@ -71,7 +71,7 @@
         "fr": {
           "items": [
             {
-              "title": "Tagliatelles avec ragoût de salsifis, chips de légumes et parmesan",
+              "title": "Risotto surprise",
               "description": "avec salade ou soupe",
               "price": "CHF 22.00",
               "tags": []
@@ -89,7 +89,7 @@
       "url": "https://www.zfv.ch/de/essen-gehen/yaye",
       "menus": {},
       "pdf_url": null,
-      "error": "de: no menu items found for 2026-12-21; fr: no menu items found for 2026-12-21",
+      "error": "de: no menu items found for 2026-12-22; fr: no menu items found for 2026-12-22",
       "meta": {
         "de": {
           "cuisine": "Kantine: Glocal, Traditional, Salate",
@@ -111,7 +111,7 @@
       "url": "https://www.zfv.ch/de/essen-gehen/belo-cafe-swiss-tph",
       "menus": {},
       "pdf_url": null,
-      "error": "de: no menu items found for 2026-12-21; fr: no menu items found for 2026-12-21",
+      "error": "de: no menu items found for 2026-12-22; fr: no menu items found for 2026-12-22",
       "meta": {
         "de": {
           "cuisine": "Kantine: Veggie, Traditional, Soul Food",
@@ -209,7 +209,7 @@
             },
             {
               "title": "Chicken Fried Noodles",
-              "description": "Fried noodles, chicken, egg, vegetables, soy sauce",
+              "description": "Stir-fried noodles, chicken, egg, vegetables, soy sauce",
               "price": "CHF 17.00",
               "tags": []
             },
@@ -412,14 +412,14 @@
         "fr": {
           "items": [
             {
-              "title": "Assiette fitness au poulet",
+              "title": "Assiette fitness avec poulet",
               "description": "Blanc de poulet grillé avec salade composée en accompagnement",
               "price": "Fr. 16.50",
               "tags": []
             },
             {
               "title": "Assiette fitness au saumon",
-              "description": "Filet de saumon poêlé avec salade d’accompagnement colorée",
+              "description": "Filet de saumon poêlé avec salade composée en accompagnement",
               "price": "Fr. 18.00",
               "tags": []
             },
