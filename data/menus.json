@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T13:30:30+00:00",
-  "date": "2026-12-23",
-  "weekday": "wednesday",
+  "generated_at": "2026-12-24T13:37:50+00:00",
+  "date": "2026-12-24",
+  "weekday": "thursday",
   "restaurants": [
     {
       "id": "hortus",
@@ -50,9 +50,9 @@
         "de": {
           "items": [
             {
-              "title": "Fleisch surprise",
+              "title": "Sellerie-Piccata mit Safran-Risotto geröstetem Federkohl & confierten Birnen",
               "description": "inkl. Salat oder Suppe",
-              "price": "CHF 25.00",
+              "price": "CHF 22.00",
               "tags": []
             }
           ]
@@ -60,9 +60,9 @@
         "en": {
           "items": [
             {
-              "title": "Meat surprise",
+              "title": "Celery piccata with saffron risotto, roasted kale & confit pears",
               "description": "incl. salad or soup",
-              "price": "CHF 25.00",
+              "price": "CHF 22.00",
               "tags": []
             }
           ],
@@ -71,16 +71,16 @@
         "fr": {
           "items": [
             {
-              "title": "Viande surprise",
+              "title": "Piccata de céleri avec risotto au safran, chou kale rôti et poires confites",
               "description": "avec salade ou soupe",
-              "price": "CHF 25.00",
+              "price": "CHF 22.00",
               "tags": []
             }
           ],
           "translated_from": "de"
         }
       },
-      "pdf_url": "https://biobistro.bsb.ch/volumes/resources/Gastronomie_Restaurants_Menueplan/Bio-Bistro/26KW-52.pdf",
+      "pdf_url": "https://biobistro.bsb.ch/volumes/resources/Gastronomie_Restaurants_Menueplan/Bio-Bistro/27KW-1.pdf",
       "error": null
     },
     {
@@ -89,7 +89,7 @@
       "url": "https://www.zfv.ch/de/essen-gehen/yaye",
       "menus": {},
       "pdf_url": null,
-      "error": "de: no menu items found for 2026-12-23; fr: no menu items found for 2026-12-23",
+      "error": "de: no menu items found for 2026-12-24; fr: no menu items found for 2026-12-24",
       "meta": {
         "de": {
           "cuisine": "Kantine: Glocal, Traditional, Salate",
@@ -111,7 +111,7 @@
       "url": "https://www.zfv.ch/de/essen-gehen/belo-cafe-swiss-tph",
       "menus": {},
       "pdf_url": null,
-      "error": "de: no menu items found for 2026-12-23; fr: no menu items found for 2026-12-23",
+      "error": "de: no menu items found for 2026-12-24; fr: no menu items found for 2026-12-24",
       "meta": {
         "de": {
           "cuisine": "Kantine: Veggie, Traditional, Soul Food",
@@ -209,7 +209,7 @@
             },
             {
               "title": "Chicken Fried Noodles",
-              "description": "Fried noodles, chicken, egg, vegetables, soy sauce",
+              "description": "Stir-fried noodles, chicken, egg, vegetables, soy sauce",
               "price": "CHF 17.00",
               "tags": []
             },
@@ -272,7 +272,7 @@
             },
             {
               "title": "CURRY VERT AVEC TOFU",
-              "description": "Curry épicé avec poivrons, ananas, pommes de terre, tomates, riz",
+              "description": "Curry épicé avec piments, ananas, pommes de terre, tomates, riz",
               "price": "CHF 21.50",
               "tags": [
                 "vegetarian"
