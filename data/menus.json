@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T13:37:50+00:00",
-  "date": "2026-12-24",
-  "weekday": "thursday",
+  "generated_at": "2026-12-25T13:28:22+00:00",
+  "date": "2026-12-25",
+  "weekday": "friday",
   "restaurants": [
     {
       "id": "hortus",
@@ -50,7 +50,7 @@
         "de": {
           "items": [
             {
-              "title": "Sellerie-Piccata mit Safran-Risotto geröstetem Federkohl & confierten Birnen",
+              "title": "Blumenkohl-Steak mit Onsen-Ei Pommes risolées & Kohlrabi-Vinaigrette",
               "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
               "tags": []
@@ -60,7 +60,7 @@
         "en": {
           "items": [
             {
-              "title": "Celery piccata with saffron risotto, roasted kale & confit pears",
+              "title": "Cauliflower steak with an onsen egg, pommes risolées & kohlrabi vinaigrette",
               "description": "incl. salad or soup",
               "price": "CHF 22.00",
               "tags": []
@@ -71,7 +71,7 @@
         "fr": {
           "items": [
             {
-              "title": "Piccata de céleri avec risotto au safran, chou kale rôti et poires confites",
+              "title": "Steak de chou-fleur avec œuf onsen, pommes de terre risolées et vinaigrette au chou-rave",
               "description": "avec salade ou soupe",
               "price": "CHF 22.00",
               "tags": []
@@ -89,7 +89,7 @@
       "url": "https://www.zfv.ch/de/essen-gehen/yaye",
       "menus": {},
       "pdf_url": null,
-      "error": "de: no menu items found for 2026-12-24; fr: no menu items found for 2026-12-24",
+      "error": "de: no menu items found for 2026-12-25; fr: no menu items found for 2026-12-25",
       "meta": {
         "de": {
           "cuisine": "Kantine: Glocal, Traditional, Salate",
@@ -111,7 +111,7 @@
       "url": "https://www.zfv.ch/de/essen-gehen/belo-cafe-swiss-tph",
       "menus": {},
       "pdf_url": null,
-      "error": "de: no menu items found for 2026-12-24; fr: no menu items found for 2026-12-24",
+      "error": "de: no menu items found for 2026-12-25; fr: no menu items found for 2026-12-25",
       "meta": {
         "de": {
           "cuisine": "Kantine: Veggie, Traditional, Soul Food",
@@ -209,7 +209,7 @@
             },
             {
               "title": "Chicken Fried Noodles",
-              "description": "Stir-fried noodles, chicken, egg, vegetables, soy sauce",
+              "description": "Fried noodles, chicken, egg, vegetables, soy sauce",
               "price": "CHF 17.00",
               "tags": []
             },
@@ -272,7 +272,7 @@
             },
             {
               "title": "CURRY VERT AVEC TOFU",
-              "description": "Curry épicé avec piments, ananas, pommes de terre, tomates, riz",
+              "description": "Curry épicé avec poivrons, ananas, pommes de terre, tomates, riz",
               "price": "CHF 21.50",
               "tags": [
                 "vegetarian"
@@ -419,7 +419,7 @@
             },
             {
               "title": "Assiette fitness au saumon",
-              "description": "Filet de saumon poêlé avec salade composée en accompagnement",
+              "description": "Filet de saumon poêlé avec salade d’accompagnement colorée",
               "price": "Fr. 18.00",
               "tags": []
             },
