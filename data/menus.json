@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T16:05:40+00:00",
-  "date": "2026-12-28",
-  "weekday": "monday",
+  "generated_at": "2026-12-29T14:51:06+00:00",
+  "date": "2026-12-29",
+  "weekday": "tuesday",
   "restaurants": [
     {
       "id": "hortus",
@@ -50,7 +50,7 @@
         "de": {
           "items": [
             {
-              "title": "Orrecchiette all'arrabiata mit Oliven Rucola & Parmesan-Chip",
+              "title": "Bohnen-Eintopf mit sautiertem Rotkraut Kräuter-Sauerrahm & Popcorn",
               "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
               "tags": []
@@ -60,7 +60,7 @@
         "en": {
           "items": [
             {
-              "title": "Orecchiette all'arrabiata with olives, arugula & Parmesan crisp",
+              "title": "Bean stew with sautéed red cabbage, herb sour cream & popcorn",
               "description": "incl. salad or soup",
               "price": "CHF 22.00",
               "tags": []
@@ -71,7 +71,7 @@
         "fr": {
           "items": [
             {
-              "title": "Orecchiette all'arrabiata aux olives, roquette et chips de parmesan",
+              "title": "Ragoût de haricots avec chou rouge sauté, crème aigre aux herbes et pop-corn",
               "description": "avec salade ou soupe",
               "price": "CHF 22.00",
               "tags": []
@@ -89,7 +89,7 @@
       "url": "https://www.zfv.ch/de/essen-gehen/yaye",
       "menus": {},
       "pdf_url": null,
-      "error": "de: no menu items found for 2026-12-28; fr: no menu items found for 2026-12-28",
+      "error": "de: no menu items found for 2026-12-29; fr: no menu items found for 2026-12-29",
       "meta": {
         "de": {
           "cuisine": "Kantine: Glocal, Traditional, Salate",
@@ -111,7 +111,7 @@
       "url": "https://www.zfv.ch/de/essen-gehen/belo-cafe-swiss-tph",
       "menus": {},
       "pdf_url": null,
-      "error": "de: no menu items found for 2026-12-28; fr: no menu items found for 2026-12-28",
+      "error": "de: no menu items found for 2026-12-29; fr: no menu items found for 2026-12-29",
       "meta": {
         "de": {
           "cuisine": "Kantine: Veggie, Traditional, Soul Food",
@@ -209,7 +209,7 @@
             },
             {
               "title": "Chicken Fried Noodles",
-              "description": "Stir-fried noodles, chicken, egg, vegetables, soy sauce",
+              "description": "Fried noodles, chicken, egg, vegetables, soy sauce",
               "price": "CHF 17.00",
               "tags": []
             },
@@ -412,7 +412,7 @@
         "fr": {
           "items": [
             {
-              "title": "Assiette fitness avec poulet",
+              "title": "Assiette fitness au poulet",
               "description": "Blanc de poulet grillé avec salade composée en accompagnement",
               "price": "Fr. 16.50",
               "tags": []
