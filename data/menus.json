@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T14:51:06+00:00",
-  "date": "2026-12-29",
-  "weekday": "tuesday",
+  "generated_at": "2026-12-30T13:58:33+00:00",
+  "date": "2026-12-30",
+  "weekday": "wednesday",
   "restaurants": [
     {
       "id": "hortus",
@@ -50,9 +50,17 @@
         "de": {
           "items": [
             {
-              "title": "Bohnen-Eintopf mit sautiertem Rotkraut Kräuter-Sauerrahm & Popcorn",
+              "title": "Winterliches Wurzelgemüse-Ragout mit Orangen-Polenta & Stangensellerie-Hobel",
               "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
+              "tags": [
+                "vegetarian"
+              ]
+            },
+            {
+              "title": "Ragout vom Rind mit Orangen-Polenta geschmortem Wintergemüse & Stangensellerie-Hobel",
+              "description": "inkl. Salat oder Suppe",
+              "price": "CHF 25.00",
               "tags": []
             }
           ]
@@ -60,9 +68,17 @@
         "en": {
           "items": [
             {
-              "title": "Bean stew with sautéed red cabbage, herb sour cream & popcorn",
+              "title": "Winter root vegetable ragout with orange polenta & shaved celery",
               "description": "incl. salad or soup",
               "price": "CHF 22.00",
+              "tags": [
+                "vegetarian"
+              ]
+            },
+            {
+              "title": "Beef ragout with orange polenta, braised winter vegetables & shaved celery",
+              "description": "incl. salad or soup",
+              "price": "CHF 25.00",
               "tags": []
             }
           ],
@@ -71,9 +87,17 @@
         "fr": {
           "items": [
             {
-              "title": "Ragoût de haricots avec chou rouge sauté, crème aigre aux herbes et pop-corn",
+              "title": "Ragoût hivernal de légumes-racines avec polenta à l’orange et céleri en copeaux",
               "description": "avec salade ou soupe",
               "price": "CHF 22.00",
+              "tags": [
+                "vegetarian"
+              ]
+            },
+            {
+              "title": "Ragoût de bœuf avec polenta à l’orange, légumes d’hiver braisés et copeaux de céleri",
+              "description": "avec salade ou soupe",
+              "price": "CHF 25.00",
               "tags": []
             }
           ],
@@ -89,7 +113,7 @@
       "url": "https://www.zfv.ch/de/essen-gehen/yaye",
       "menus": {},
       "pdf_url": null,
-      "error": "de: no menu items found for 2026-12-29; fr: no menu items found for 2026-12-29",
+      "error": "de: no menu items found for 2026-12-30; fr: no menu items found for 2026-12-30",
       "meta": {
         "de": {
           "cuisine": "Kantine: Glocal, Traditional, Salate",
@@ -111,7 +135,7 @@
       "url": "https://www.zfv.ch/de/essen-gehen/belo-cafe-swiss-tph",
       "menus": {},
       "pdf_url": null,
-      "error": "de: no menu items found for 2026-12-29; fr: no menu items found for 2026-12-29",
+      "error": "de: no menu items found for 2026-12-30; fr: no menu items found for 2026-12-30",
       "meta": {
         "de": {
           "cuisine": "Kantine: Veggie, Traditional, Soul Food",
@@ -209,7 +233,7 @@
             },
             {
               "title": "Chicken Fried Noodles",
-              "description": "Fried noodles, chicken, egg, vegetables, soy sauce",
+              "description": "Stir-fried noodles, chicken, egg, vegetables, soy sauce",
               "price": "CHF 17.00",
               "tags": []
             },
