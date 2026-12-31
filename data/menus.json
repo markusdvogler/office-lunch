@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T13:58:33+00:00",
-  "date": "2026-12-30",
-  "weekday": "wednesday",
+  "generated_at": "2026-12-31T14:13:45+00:00",
+  "date": "2026-12-31",
+  "weekday": "thursday",
   "restaurants": [
     {
       "id": "hortus",
@@ -50,17 +50,9 @@
         "de": {
           "items": [
             {
-              "title": "Winterliches Wurzelgemüse-Ragout mit Orangen-Polenta & Stangensellerie-Hobel",
+              "title": "Sellerie-Piccata mit Safran-Risotto geröstetem Federkohl & confierten Birnen",
               "description": "inkl. Salat oder Suppe",
               "price": "CHF 22.00",
-              "tags": [
-                "vegetarian"
-              ]
-            },
-            {
-              "title": "Ragout vom Rind mit Orangen-Polenta geschmortem Wintergemüse & Stangensellerie-Hobel",
-              "description": "inkl. Salat oder Suppe",
-              "price": "CHF 25.00",
               "tags": []
             }
           ]
@@ -68,17 +60,9 @@
         "en": {
           "items": [
             {
-              "title": "Winter root vegetable ragout with orange polenta & shaved celery",
+              "title": "Celery piccata with saffron risotto, roasted kale & confit pears",
               "description": "incl. salad or soup",
               "price": "CHF 22.00",
-              "tags": [
-                "vegetarian"
-              ]
-            },
-            {
-              "title": "Beef ragout with orange polenta, braised winter vegetables & shaved celery",
-              "description": "incl. salad or soup",
-              "price": "CHF 25.00",
               "tags": []
             }
           ],
@@ -87,17 +71,9 @@
         "fr": {
           "items": [
             {
-              "title": "Ragoût hivernal de légumes-racines avec polenta à l’orange et céleri en copeaux",
+              "title": "Piccata de céleri avec risotto au safran, chou kale rôti et poires confites",
               "description": "avec salade ou soupe",
               "price": "CHF 22.00",
-              "tags": [
-                "vegetarian"
-              ]
-            },
-            {
-              "title": "Ragoût de bœuf avec polenta à l’orange, légumes d’hiver braisés et copeaux de céleri",
-              "description": "avec salade ou soupe",
-              "price": "CHF 25.00",
               "tags": []
             }
           ],
@@ -113,7 +89,7 @@
       "url": "https://www.zfv.ch/de/essen-gehen/yaye",
       "menus": {},
       "pdf_url": null,
-      "error": "de: no menu items found for 2026-12-30; fr: no menu items found for 2026-12-30",
+      "error": "de: no menu items found for 2026-12-31; fr: no menu items found for 2026-12-31",
       "meta": {
         "de": {
           "cuisine": "Kantine: Glocal, Traditional, Salate",
@@ -135,7 +111,7 @@
       "url": "https://www.zfv.ch/de/essen-gehen/belo-cafe-swiss-tph",
       "menus": {},
       "pdf_url": null,
-      "error": "de: no menu items found for 2026-12-30; fr: no menu items found for 2026-12-30",
+      "error": "de: no menu items found for 2026-12-31; fr: no menu items found for 2026-12-31",
       "meta": {
         "de": {
           "cuisine": "Kantine: Veggie, Traditional, Soul Food",
@@ -233,7 +209,7 @@
             },
             {
               "title": "Chicken Fried Noodles",
-              "description": "Stir-fried noodles, chicken, egg, vegetables, soy sauce",
+              "description": "Fried noodles, chicken, egg, vegetables, soy sauce",
               "price": "CHF 17.00",
               "tags": []
             },
@@ -296,7 +272,7 @@
             },
             {
               "title": "CURRY VERT AVEC TOFU",
-              "description": "Curry épicé avec poivrons, ananas, pommes de terre, tomates, riz",
+              "description": "Curry épicé avec piments, ananas, pommes de terre, tomates, riz",
               "price": "CHF 21.50",
               "tags": [
                 "vegetarian"
@@ -436,7 +412,7 @@
         "fr": {
           "items": [
             {
-              "title": "Assiette fitness au poulet",
+              "title": "Assiette fitness avec poulet",
               "description": "Blanc de poulet grillé avec salade composée en accompagnement",
               "price": "Fr. 16.50",
               "tags": []
